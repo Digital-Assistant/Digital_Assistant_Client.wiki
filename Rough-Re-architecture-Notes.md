@@ -1,3 +1,4 @@
+(Is it better to maintain the below in gDrive and link it here? - gDocs, diagrams etc give more formatting options)
 Overview: This document is an informal capture of all aspects we will need in the new high performance, high maintainability architecture. This also covers how to produce high quality code. Objective is to evaluate and use ‘state of the art’ architecture and technology components to produce a world class SaaS product/project. 
 
 Non Functional Requirements:
