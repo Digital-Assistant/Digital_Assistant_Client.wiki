@@ -39,3 +39,13 @@ Major output documents, components etc
 1. Technical Design
 1. Unit-Testing Framework (TDD/BDD) - (Mocha+sinon+chai) vs. Jest vs. Jasmine
 1. Logging
+1. Javascript Framework - Nodejs
+1. Auto-generated documentation in js…
+1. Best practices of writing js code...
+1. CI/CD + automated testing (above) (JS-SDK, BrowserExtension, backend APIs)
+1. Internationalisation
+1. User mgmt (Keycloak?)
+1. Authentication, Authorization...
+1. Token mgmt ?
+1. Billing - KillBill?
+
