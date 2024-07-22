@@ -1,0 +1,94 @@
+## 1. Introduction
+
+In the rapidly evolving landscape of artificial intelligence and software development, the ability to automatically generate unit tests has become increasingly valuable. This study aims to evaluate and compare the performance of various Large Language Models (LLMs) in generating unit tests for the Digital Assistant Client project. We tested ten different LLMs, including popular models like GPT-3.5 Turbo, GPT-4 Turbo, and Gemini Pro, to assess their capabilities in creating effective and comprehensive unit tests.
+
+## 2. Methodology
+
+Our experiment focused on generating unit tests for five key methods in the Digital Assistant Client:
+
+1. recordservice.test.ts
+2. searchservice.test.ts
+3. translateservice.test.ts
+4. userService.test.ts
+5. userVote.test.ts
+
+For each method, we used the following LLMs:
+
+- GPT-3.5 Turbo
+- GPT-4 Turbo
+- GPT-4o
+- Opus
+- Sonnet
+- Haiku
+- Mixtral
+- Gemini Pro
+- Gemini Flash
+- GPT-3.5 Sonnet
+
+We measured three key metrics for each LLM:
+
+1. Number of Generated Unit Tests: The initial number of tests produced by the LLM.
+2. Number of Unit Tests with Extra Prompting: Additional tests generated after providing more context or requests.
+3. Number of Test Cases Common Among All LLMs: Tests that were consistently generated across different models.
+
+## 3. Results Overview
+
+![overall_performance_chart](https://github.com/user-attachments/assets/c43d1337-1f08-4119-8cde-4676eff5a33c)
+
+<Note to self: I think we need to double check the labels i.e. it looks like prompting reduced unit-tests. That can't be right >
+
+The chart above provides an overview of LLM performance across all tested methods. Key observations include:
+
+- Mixtral consistently generated the highest number of initial tests and additional tests with extra prompting.
+- GPT-4o and Sonnet showed strong performance in generating additional tests with extra prompting.
+- GPT-3.5 Turbo generally produced the fewest initial tests but showed improvement with extra prompting.
+
+## 4. Detailed Analysis by Method
+
+### 4.1 recordservice.test.ts
+
+![recordservice test ts](https://github.com/user-attachments/assets/6b60e4a9-a703-4e15-b357-65e601bcb69b)
+
+
+For recordservice.test.ts, Sonnet generated the most initial tests (25), while Mixtral produced the most additional tests with extra prompting (20). Opus and Sonnet had the highest number of common tests (20) across all LLMs.
+
+### 4.2 searchservice.test.ts
+
+[Search Service Chart]
+
+For searchservice.test.ts, Mixtral generated the most initial tests (20) and additional tests with extra prompting (22). GPT-4o showed a significant increase in test generation with extra prompting, producing 33 additional tests.
+
+### 4.3 translateservice.test.ts
+
+[Translate Service Chart]
+
+For translateservice.test.ts, Mixtral again led in both initial test generation (20) and additional tests with extra prompting (20). GPT-4o showed strong performance with extra prompting, generating 22 additional tests.
+
+### 4.4 userService.test.ts and 4.5 userVote.test.ts
+
+[User Services Chart]
+
+For both userService.test.ts and userVote.test.ts, Mixtral consistently generated the highest number of initial tests. GPT-4o showed strong performance in generating additional tests with extra prompting for both methods.
+
+## 5. LLM Performance Comparison
+
+[LLM Comparison Chart]
+
+## 6. Key Observations and Insights
+
+- Mixtral consistently outperformed other LLMs in terms of the number of tests generated, both initially and with extra prompting.
+- GPT-4o showed remarkable improvement with extra prompting, often generating significantly more tests when given additional context.
+- Gemini Pro and Gemini Flash demonstrated consistent performance across different methods, with quick generation times noted by developers.
+- GPT-3.5 Turbo, while generating fewer tests initially, showed good improvement with extra prompting and was noted for its speed.
+- Some LLMs, particularly Mixtral, had issues with generating import statements correctly, requiring additional developer intervention.
+
+## 7. Conclusion
+
+Based on our analysis, we can conclude that:
+
+1. Mixtral is the top performer for generating a high volume of unit tests, making it suitable for projects requiring extensive test coverage.
+2. GPT-4o is particularly effective when extra context or prompting is provided, making it valuable for more complex testing scenarios.
+3. Gemini Pro and Gemini Flash offer a good balance of performance and speed, making them suitable for projects with time constraints.
+4. While GPT-3.5 Turbo generates fewer tests, its speed and improvement with prompting make it a good choice for rapid prototyping or initial test suite creation.
+
+When selecting an LLM for unit test generation, developers should consider their specific needs, balancing factors such as test quantity, quality, generation speed, and the model's responsiveness to additional prompting.
