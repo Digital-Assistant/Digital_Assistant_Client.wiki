@@ -1,7 +1,7 @@
 ## 1. Introduction
 
 In the rapidly evolving landscape of artificial intelligence and software development, the ability to automatically generate unit tests has become increasingly valuable. This study aims to evaluate and compare the performance of various Large Language Models (LLMs) in generating unit tests for the Digital Assistant Client project. We tested ten different LLMs, including popular models like GPT-3.5 Turbo, GPT-4 Turbo, and Gemini Pro, to assess their capabilities in creating effective and comprehensive unit tests.
-The tests were carried out by <Ganesh> and <Navya> (insert their github profile links here.)
+Yuresh (https://github.com/yureshwar) led the team of (Ganesh) and (Navya>) (insert their github profile links here.)
 
 ## 2. Methodology
 
@@ -36,7 +36,7 @@ We measured three key metrics for each LLM:
 
 ![overall_performance_chart](https://github.com/user-attachments/assets/c43d1337-1f08-4119-8cde-4676eff5a33c)
 
-<Note to self: I think we need to double check the labels i.e. it looks like prompting reduced unit-tests. That can't be right >
+(Note to self: I think we need to double check the labels i.e. it looks like prompting reduced unit-tests. That can't be right )
 
 The chart above provides an overview of LLM performance across all tested methods. Key observations include:
 
