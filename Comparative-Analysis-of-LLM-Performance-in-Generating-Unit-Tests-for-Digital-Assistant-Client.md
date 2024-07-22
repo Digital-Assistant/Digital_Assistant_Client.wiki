@@ -96,6 +96,11 @@ Based on our analysis, we can conclude that:
 
 When selecting an LLM for unit test generation, developers should consider their specific needs, balancing factors such as test quantity, quality, generation speed, and the model's responsiveness to additional prompting.
 
+Todo:
+1. Try and get the pricing for each of the LLMS - this may help with getting a feel for the ROI
+2. Put up the charts/graphs for the rest of the data.
+3. Update the conclusions and insights.
+
 The data file: 
 [unit test generation.csv](https://github.com/user-attachments/files/16335156/unit.test.generation.csv) (We had a larger file with more raw data but we cleaned it up for sonnet 3.5).
 
