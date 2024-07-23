@@ -74,7 +74,9 @@ This experiment demonstrates the power of leveraging AI tools to improve complex
 - It may take a few iterations to improve prompting.
 - Recommendations for similar projects: leverage AI tools to implement performance best practices. A little bit of prior research and just asking for desired improvements in the prompts will ensure world-class outcomes.
 
-## **Note**: I realised that I could improve my prompting and also decided to have a plain javascript configs instead of typescript. I discarded the output and ran more experiments. Will publish those too once I find time to write the article.  
+### **Note**: I realised that I could improve my prompting and also decided to have a plain javascript configs instead of typescript. I discarded the output and ran more experiments.  
+ - Here is one experiment with a simplistic prompt: https://github.com/Digital-Assistant/Digital_Assistant_Client/wiki/Webpack-Configuration-Refactoring:-Testing-with-a-simple,-unsophisticated-prompt  
+ - Will publish more as and when I find time. 
 
 ## Appendices
 - **Full Conversation**: The complete interaction with openDevin and the Sonnet model is available in the attached text file.
@@ -82,11 +84,6 @@ This experiment demonstrates the power of leveraging AI tools to improve complex
 - **Relevant Links**:
   - [GitHub Repository](https://github.com/Digital-Assistant/Digital_Assistant_Client)
   - [Original Webpack Configuration](https://github.com/Digital-Assistant/Digital_Assistant_Client/blob/master/webpack.config.js)
-  - Todo: wiki does not allow upload of txt/ts files. Figure out how to attach the output webpack.ts file.  
-
-Todo:
-Summarise feedback for openDevin Developers.
+  - Here is the final output : [openDevin_Sonnet3.5_webpack.config.zip](https://github.com/user-attachments/files/16348707/openDevin_Sonnet3.5_webpack.config.zip)  
 
 ---
-
-**Note**: The resource usage images are embedded as examples. Replace the URLs with the actual paths to your images.
