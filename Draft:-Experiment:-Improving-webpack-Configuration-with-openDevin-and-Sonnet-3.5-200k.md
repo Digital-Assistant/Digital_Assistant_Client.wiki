@@ -67,7 +67,7 @@ This experiment demonstrates the power of leveraging AI tools to improve complex
 - Valuable learning experience in understanding webpack and modern JavaScript tooling.
 - Recommendations for similar projects: leverage AI tools, modularize configurations, and implement performance best practices.
 
-**Note**: I realised that I could improve my prompting and also decided to have a plain javascript configs instead of typescript. I discarded the output and ran more experiments. Will publish those too once I find time to write the article.  
+## **Note**: I realised that I could improve my prompting and also decided to have a plain javascript configs instead of typescript. I discarded the output and ran more experiments. Will publish those too once I find time to write the article.  
 
 ## Appendices
 - **Full Conversation**: The complete interaction with openDevin and the Sonnet model is available in the attached text file.
