@@ -1,5 +1,3 @@
-# Improving a React Project's Webpack Configuration with openDevin and Sonnet 3.5 200k
-
 ## Introduction
 In this article, I document my journey to improve the webpack configuration of a React project. My goal was to enhance performance and maintainability, despite my lack of knowledge in JavaScript, TypeScript, React, and webpack. I leveraged openDevin and the Sonnet 3.5 200k language model to achieve this.
 
