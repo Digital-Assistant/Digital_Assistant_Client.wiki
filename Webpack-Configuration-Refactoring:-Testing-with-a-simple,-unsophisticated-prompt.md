@@ -45,7 +45,7 @@ Did not do a more in-depth comparison but this illustrates that prompting can ma
 ## Section for openDevin Developers
 
 Based on the observations and suggestions in the conversation file, here are some key points for the openDevin development team:
-
+(Disclaimer: Sonnet generated most of below, I edited some stuff but I agree with all of the below.)
 1. **File System Awareness**: Improve the AI's awareness of the current file system state. This could prevent attempts to read non-existent files or unnecessary file creation steps.
 
 2. **Context Retention**: Enhance the AI's ability to retain context from previous interactions within the same conversation. This would reduce redundant explanations and actions.
