@@ -82,6 +82,7 @@ This experiment demonstrates the power of leveraging AI tools to improve complex
 - **Relevant Links**:
   - [GitHub Repository](https://github.com/Digital-Assistant/Digital_Assistant_Client)
   - [Original Webpack Configuration](https://github.com/Digital-Assistant/Digital_Assistant_Client/blob/master/webpack.config.js)
+  - Todo: wiki does not allow upload of txt/ts files. Figure out how to attach the output webpack.ts file.  
 
 Todo:
 Summarise feedback for openDevin Developers.
