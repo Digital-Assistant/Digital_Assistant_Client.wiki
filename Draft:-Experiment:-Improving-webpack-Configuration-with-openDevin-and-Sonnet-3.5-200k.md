@@ -17,6 +17,7 @@ To set up the experiment, I used the following tools and resources:
 - The original webpack configuration file: [webpack.config.js](https://github.com/Digital-Assistant/Digital_Assistant_Client/blob/master/webpack.config.js)
 - openDevin for interaction with the Sonnet 3.5 200k language model
 - Cody for initial suggestions
+- To do a fair evaluation of openDevin, I accepted all its suggestions without modifications. i.e. I did not try to prompt it midway through the execution process.  
 
 ## Execution of the Experiment
 Here is a step-by-step explanation of the experiment:
@@ -61,11 +62,19 @@ The refactored webpack configuration resulted in significant improvements in per
 
 Despite my initial lack of knowledge, the use of AI tools like openDevin and Sonnet allowed for an efficient and effective refactor. The manual confirmations added time but provided valuable learning insights.
 
+## Comparison with Coding Assistants
+ - I did similar exercises with Coding Assistants like SourceGraph Cody. I expected openDevin to test its output by trying to run the build. I would have expected it to try to build after every logical step or at least at the end. It did not try to build even once.  Was it because I aborted it in between ?
+ - The other major issue I noticed is that it did not split the file into multiple files: 'common', 'dev' and 'prod' configurations. While it created different sections for these in the same file, I would have expected openDevin to create new files to separate out the logic. To be fair, I could have prompted for this midway but I wanted to see what it will produce without any intervention from me. 
+
+(Spoiler: openDevin did execute the above steps in subsequent experiments but with different prompting.)
+
+Overall, for this particular scenario, I think that openDevin was only marginally better than a Coding Assistant. I will try to fix these issues with better prompting in the next iteration of this experiment.    
+
 ## Conclusion
 This experiment demonstrates the power of leveraging AI tools to improve complex codebases, even with limited prior knowledge. The key findings and benefits include:
-- Enhanced performance and maintainability of the webpack configuration.
-- Valuable learning experience in understanding webpack and modern JavaScript tooling.
-- Recommendations for similar projects: leverage AI tools, modularize configurations, and implement performance best practices.
+- openDevin (and Agentic approaches) too benefit from better prompting.
+- It may take a few iterations to improve prompting.
+- Recommendations for similar projects: leverage AI tools to implement performance best practices. A little bit of prior research and just asking for desired improvements in the prompts will ensure world-class outcomes.
 
 ## **Note**: I realised that I could improve my prompting and also decided to have a plain javascript configs instead of typescript. I discarded the output and ran more experiments. Will publish those too once I find time to write the article.  
 
