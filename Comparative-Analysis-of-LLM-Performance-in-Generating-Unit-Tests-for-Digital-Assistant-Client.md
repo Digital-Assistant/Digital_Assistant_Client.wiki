@@ -50,20 +50,23 @@ The chart above provides an overview of LLM performance across all tested method
 
 ### 4.1 recordservice.test.ts
 
-![recordservice test ts](https://github.com/user-attachments/assets/6b60e4a9-a703-4e15-b357-65e601bcb69b)
+![stacked-bar-recordservice test ts](https://github.com/user-attachments/assets/958cb086-6de6-4ff2-a2b1-26a6b3c90b3f)
+![filled-net-recordservice test ts](https://github.com/user-attachments/assets/63a6c2e5-9215-4ebc-85aa-1ce25504f9dd)
 
 
-For recordservice.test.ts, Sonnet generated the most initial tests (25), while Mixtral produced the most additional tests with extra prompting (20). Opus and Sonnet had the highest number of common tests (20) across all LLMs.
+For recordservice.test.ts, Sonnet generated the most initial tests (25), while Mixtral produced the most additional tests with extra prompting (20). 
 
 ### 4.2 searchservice.test.ts
 
-[Search Service Chart]
+![stacked-bar-searchservice test ts](https://github.com/user-attachments/assets/37cdd39b-c6e5-4223-9e25-139234dbb3b8)
+![filled-net-searchservice test ts](https://github.com/user-attachments/assets/9e5d9285-e9f3-4427-a4be-b548eaacf5b0)
 
 For searchservice.test.ts, Mixtral generated the most initial tests (20) and additional tests with extra prompting (22). GPT-4o showed a significant increase in test generation with extra prompting, producing 33 additional tests.
 
 ### 4.3 translateservice.test.ts
 
-[Translate Service Chart]
+![stacked-bar-translateservice test ts](https://github.com/user-attachments/assets/9e0b99de-5b2b-4f12-be2c-0056c19beb06)
+![filled-net-translateservice test ts](https://github.com/user-attachments/assets/5026c910-ab7e-440b-ad8f-05cd7153b8ee)
 
 For translateservice.test.ts, Mixtral again led in both initial test generation (20) and additional tests with extra prompting (20). GPT-4o showed strong performance with extra prompting, generating 22 additional tests.
 
