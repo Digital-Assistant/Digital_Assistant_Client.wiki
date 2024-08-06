@@ -106,7 +106,7 @@ Implementing GenAI tools across a large development team requires a structured a
 
 ### Key Focus Areas
 
-1. **Unit Testing**: Improve test coverage and quality, reducing bug density by 30-70%.
+1. **Unit Testing**: Improve test coverage and quality, reducing bug density by 30-70%. 
 2. **Documentation**: Enhance code maintainability with better documentation practices.
 3. **Error Handling**: Improve code stability and reduce bugs by 20-40%.
 4. **Validation**: Implement robust input validation, reducing data-related issues by 15-30%.
@@ -118,6 +118,7 @@ Implementing GenAI tools across a large development team requires a structured a
 3. **Discussion on Tool Limitations (15 minutes)**: Address potential drawbacks and how to mitigate them.
 4. **Review of Research and Comparisons (15 minutes)**: Examine studies on AI coding assistant effectiveness.
 5. **Brainstorming Session (15 minutes)**: Plan for further practice and team-wide dissemination.
+6. **Skim through this study (10 minutes): [Performance of different LLMs in generating Unit tests](https://github.com/Digital-Assistant/Digital_Assistant_Client/wiki/Comparative-Analysis-of-LLM-Performance-in-Generating-Unit-Tests-with-SourceGraph-Cody) 
 
 ### Post-Workshop Activities
 
@@ -177,7 +178,7 @@ Implementing GenAI tools across a large development team requires a structured a
 1. **Advanced CI/CD Optimization (30 minutes)**: Improve build scripts and deployment configs with AI.
 2. **Security Audit and Enhancement (30 minutes)**: Use AI to identify and fix security vulnerabilities.
 3. **New Technology Integration Exercise (30 minutes)**: Integrate an unfamiliar technology (e.g., Redis, Elasticsearch) using AI assistance.
-4. **Agentic AI Demonstration (30 minutes)**: Showcase advanced AI capabilities with agentic frameworks.
+4. **Agentic AI Demonstration (30 minutes)**: Showcase advanced AI capabilities with agentic frameworks. [Here is link to an experiment with openDevin](https://github.com/Digital-Assistant/Digital_Assistant_Client/wiki/Experiment:-Improving-webpack-Configuration-with-openDevin-and-Sonnet-3.5-200k)
 5. **Brainstorming Future Applications (15 minutes)**: Discuss potential innovative uses of AI in development.
 
 ### Encouraging Innovation
@@ -221,10 +222,12 @@ Remember, the key to success lies not just in the tools themselves, but in how e
 ## 12. Additional Resources
 
 - [GitHub Copilot Documentation](https://docs.github.com/en/copilot)
+- https://www.coursera.org/learn/prompt-engineering
+- https://www.coursera.org/specializations/generative-ai-automation
 - https://www.coursera.org/specializations/prompt-engineering
 - [chatGPT for coding Subreddit](https://www.reddit.com/r/ChatGPTCoding/)
 - https://sourcegraph.com/docs/tutorials#cody
 - https://codeium.com/chat
 - [Prompt Engineering Guide](https://www.promptingguide.ai/)
 
-By embracing these AI-powered tools and following this comprehensive guide, your development team can unlock unprecedented levels of productivity and innovation. Hope this guide helps you to adapt, learn, and thrive in this new AI-augmented landscape.
+By embracing these AI-powered tools and following this comprehensive guide, your development team can unlock unprecedented levels of productivity and innovation. Hope this guide helps you to adapt, learn and thrive in this new AI-augmented landscape.
