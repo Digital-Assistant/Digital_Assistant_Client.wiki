@@ -14,16 +14,21 @@
 
 ## 1. Introduction
 
-In today's rapidly evolving tech landscape, AI coding assistants have emerged as game-changing tools for software development teams. These GenAI-powered assistants are not replacements for human developers but powerful amplifiers of their capabilities. As Benjamin Franklin wisely stated, "An investment in knowledge pays the best interest." This guide is designed to help you make that investment in your team's knowledge and skills.
+In today's rapidly evolving tech landscape, AI coding assistants have emerged as game-changing tools for software development teams. These GenAI-powered assistants are not replacements for human developers but powerful amplifiers of their capabilities. This article will guide you through improving your teams productivity by +100%.
+
+As Benjamin Franklin stated, "An investment in knowledge pays the best interest." This guide is designed to help you make that investment in your team's knowledge and skills.
 
 ### Target Audience
 
 This guide is primarily aimed at:
-- Leaders of developer teams with 15+ members
+- Leaders of mid/large developer teams with +15 members
 - Teams working with large existing codebases
 - Organizations looking to significantly boost productivity and code quality and willing to try Coding Assistants
 
-While the principles outlined here can benefit teams of all sizes, larger teams with diverse skill sets and specialized roles will find this roadmap particularly valuable.
+While the principles outlined here can benefit teams of all sizes, this guide is especially for larger teams. 
+Smaller teams without specialised roles for devops or security will derive even more benefit from these tools but can cut-short the phase wise approach to days instead of weeks. 
+
+We will also be updating this article with more examples and experiments as and when we get time to document.
 
 ### Benefits of GenAI in Software Development
 
