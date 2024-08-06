@@ -12,8 +12,6 @@
 11. [Conclusion](#11-conclusion)
 12. [Additional Resources](#12-additional-resources)
 
-![AI-powered developer team](https://i.imgur.com/XGY6Wq7.png)
-
 ## 1. Introduction
 
 In today's rapidly evolving tech landscape, AI coding assistants have emerged as game-changing tools for software development teams. These GenAI-powered assistants are not replacements for human developers but powerful amplifiers of their capabilities. As Benjamin Franklin wisely stated, "An investment in knowledge pays the best interest." This guide is designed to help you make that investment in your team's knowledge and skills.
@@ -23,7 +21,7 @@ In today's rapidly evolving tech landscape, AI coding assistants have emerged as
 This guide is primarily aimed at:
 - Leaders of developer teams with 15+ members
 - Teams working with large existing codebases
-- Organizations looking to significantly boost productivity and code quality
+- Organizations looking to significantly boost productivity and code quality and willing to try Coding Assistants
 
 While the principles outlined here can benefit teams of all sizes, larger teams with diverse skill sets and specialized roles will find this roadmap particularly valuable.
 
@@ -39,11 +37,9 @@ GenAI offers multiple beneficial outcomes for development teams:
 6. Optimizing development environments
 7. Streamlining CI/CD processes
 
-With proper training and support, these tools can help regular developers achieve world-class outcomes, rivaling the best in the industry.
+**With proper training and support, these tools can help regular developers achieve world-class outcomes, rivaling the best in the industry.**
 
 ## 2. Understanding GenAI Coding Assistants
-
-![GenAI Coding Assistant Comparison](https://i.imgur.com/NZrHQG5.png)
 
 ### Available Tools
 
@@ -51,33 +47,57 @@ The landscape of AI coding assistants is diverse and rapidly evolving. While Git
 
 - GitHub Copilot
 - Tabnine
-- Kite
-- Amazon CodeWhisperer
-- IBM AI for Code
+- SourceGraph Cody
+- Codeium
+- cursor.sh
 
-It's crucial to regularly re-evaluate these tools based on your specific project needs, as they are evolving rapidly.
+Here is a detailed evaluation we conducted a while back: [Comparison of different coding assistants](https://github.com/Digital-Assistant/Digital_Assistant_Client/discussions/459)
+
+It's worthwhile to periodically re-evaluate these tools based on your specific project needs, as they are evolving rapidly.
 
 ### Pricing Considerations
 
-The cost of AI coding assistants is relatively nominal considering the benefits they offer. Prices typically range from $9 to $40 per month per user. When weighed against the potential productivity gains, this investment can yield significant returns.
+The cost of AI coding assistants is relatively nominal considering the benefits they offer. Prices typically range from $9 to $40 per month per user. When weighed against the potential productivity gains, this investment will pay for itself in less than a month.
 
-### Key Benefits
+### Here is a limited list of areas where we saw significant benefits from coding assistants.
 
 1. **Reducing Technical Debt**: AI assistants can help identify and refactor legacy code, improving overall code quality.
-2. **Improving Code Hygiene**: Automated suggestions for best practices lead to more robust and maintainable code.
+2. **Improving Code Hygiene**: Automating best practices lead to more robust and maintainable code.
 3. **Accelerating Development**: Faster bug fixes and feature implementations through code suggestions and autocompletion.
-4. **Easing Technology Integration**: AI can provide guidance on integrating new technologies or external APIs.
-5. **Enhancing Security**: Suggestions for secure coding practices and potential vulnerability identification.
+4. **Easing Technology Integration**: AI provides very valuable guidance on integrating new technologies or external APIs.
+5. **Enhancing Security**: Suggestions for secure coding and deployment practices. We improved security of ngnix, docker-files, elastic etc.
 6. **Optimizing Environments**: Assistance in configuring development environments and toolchains.
 7. **Streamlining CI/CD**: Help in creating and optimizing CI/CD pipelines.
+
+### Here are stats we pulled from Gemini regarding productivity Gains with just improved hygiene
+
+#### +50% Improvement in Productivity
+| Best Practice | Reduction in Bug Density (%) | Increase in Productivity (%) | Notes |
+|---|---|---|---|
+| Unit Tests | 30-70 | 10-20 | Long-term benefit |
+| Documentation | - | 10-20 | Improves maintainability |
+| Inline Comments | - | - | Limited data, Focus on quality documentation |
+| Error Handling | 20-40 | 10-15 | Improves stability |
+| Validations | 15-30 | 5-10 | Cleaner data, less rework |
+
+#### +75% Time savings: 
+Incorporating best practices involves extra effort. Below is an estimate of this extra effort. 
+
+**Given that genAI generates these in minutes allowing the developer to just review them saves upto 75% of developer time for these activities.** 
+
+| Best Practice | Estimated Extra Effort (%) | Notes |
+|---|---|---|
+| Unit Tests | 20-40 | Depends on test coverage and complexity |
+| jsDocs/javaDocs | 5-15 | Can be automated for basic documentation |
+| Inline Comments | 2-5 | Depends on commenting style and frequency |
+| Error Handling | 5-15 | Depends on the complexity of error scenarios |
+| Validations | 5-10 | Depends on the number and complexity of validations |
 
 ## 3. Roadmap for Implementation
 
 Implementing GenAI tools across a large development team requires a structured approach. This roadmap is divided into three distinct phases, each building upon the previous one to maximize productivity gains and tool proficiency.
 
 ## 4. Phase 1: Best Practices Workshop (+65% productivity improvement)
-
-![Best Practices Workshop](https://i.imgur.com/ZLnL0Jh.png)
 
 ### Workshop Structure
 
@@ -103,21 +123,20 @@ Implementing GenAI tools across a large development team requires a structured a
 
 - Encourage regular practice with AI tools on daily tasks.
 - Conduct internal workshops to spread knowledge across teams.
-- Implement a gradual approach, applying best practices to all code modifications.
+- Implement a gradual approach, applying best practices to new tickets.
+- Develop an SOP for your project like [what we did](https://github.com/Digital-Assistant/Digital_Assistant_Client/discussions/459#discussioncomment-7773087).
 
 ## 5. Phase 2: Optimizations and Code Generation Workshop (+50% productivity improvement)
 
-![Optimizations and Code Generation](https://i.imgur.com/QY6V9Ys.png)
-
 ### Workshop Structure
 
-- **Duration**: 3 hours
-- **Target Audience**: All development team members
+- **Duration**: 2 hours
+- **Target Audience**: Team leads, technical managers, and senior programmers
 
 ### Key Focus Areas
 
 1. **Effective Use of Chat Window**: Maximize interaction with AI assistants.
-2. **Performance Optimizations**: Leverage AI for code performance improvements.
+2. **Performance Optimizations**: Leverage AI for code performance improvements in code as well as configuration files.
 3. **Refactoring Techniques**: Use AI to restructure and improve existing code.
 4. **Working with Unfamiliar Code**: Utilize AI to understand and modify unknown codebases.
 5. **Code Generation Strategies**: Learn to generate boilerplate and complex code structures.
@@ -126,31 +145,31 @@ Implementing GenAI tools across a large development team requires a structured a
 ### Workshop Flow
 
 1. **Introduction to Advanced Features (30 minutes)**: Overview of AI tool capabilities beyond basic coding.
-2. **Hands-on Performance Optimization (45 minutes)**: Practice optimizing code snippets with AI assistance.
-3. **Refactoring Exercise (45 minutes)**: Apply AI-suggested refactoring to a sample codebase.
-4. **API Integration Challenge (45 minutes)**: Use AI to integrate a mock external API.
-5. **Discussion and Best Practices Sharing (15 minutes)**: Team members share insights and tricks discovered.
+2. **Hands-on Performance Optimization (20 minutes)**: Practice optimizing code snippets with AI assistance.
+3. **Refactoring Exercise (20 minutes)**: Apply AI-suggested refactoring to a sample codebase.
+4. **API Integration Challenge (30 minutes)**: Use AI to integrate a mock external API.
+5. **Discussion and Best Practices Sharing (20 minutes)**: Team members share insights and tricks discovered.
 
 ### Continuous Improvement
 
 - Stay updated on new features (check at least monthly).
 - Encourage experimentation with AI tools on various coding tasks.
+- Replicate workshop internally with the team
 - Share success stories and novel use cases within the team.
 
-## 6. Phase 3: Advanced and Cutting Edge Workshop (+100% productivity improvement)
-
-![Advanced and Cutting Edge](https://i.imgur.com/P1Z2Ej8.png)
+## 6. Phase 3: Advanced and Cutting Edge Workshop (unquantified but estimated +100% productivity improvement)
 
 ### Workshop Structure
 
-- **Duration**: 4 hours
-- **Target Audience**: Senior developers, DevOps engineers, and security specialists
+- **Duration**: 2 hours
+- **Target Audience**: Team leads, technical managers, and senior programmers, DevOps engineers, and security specialists
 
 ### Key Focus Areas
 
-1. **CI/CD Improvements**: Optimize configuration files, Docker, and Kubernetes setups.
-2. **Security Enhancements**: Implement AI-assisted security best practices.
-3. **Unfamiliar Technology Integration**: Rapidly adopt new tech components with AI guidance.
+1. **CI/CD Improvements**: Optimize build files Docker, and Kubernetes setups.
+2. **Security Enhancements**: Implement security best practices in all config files.
+3. **Performance Enhancements**: Review and improve configuration files of applications like ngnix, mariaDB/postGres, application/framework configs etc.
+4. **Unfamiliar Technology Integration**: Rapidly adopt new tech components with AI guidance.
 4. **Agentic Frameworks Exploration**: Introduce cutting-edge AI frameworks like openDevin.
 
 ### Workshop Flow
@@ -176,8 +195,6 @@ Implementing GenAI tools across a large development team requires a structured a
 - Develop team-specific guidelines for AI tool usage.
 
 ## 8. Challenges and Considerations
-
-![Challenges and Considerations](https://i.imgur.com/JnTLRpf.png)
 
 - **Output Verification**: Always review and test AI-generated code thoroughly.
 - **Security and Privacy**: Never expose sensitive source code to external AI tools without proper vetting.
@@ -206,7 +223,7 @@ Remember, the key to success lies not just in the tools themselves, but in how e
 
 - [GitHub Copilot Documentation](https://docs.github.com/en/copilot)
 - [Prompt Engineering Guide](https://www.promptingguide.ai/)
-- [AI for Developers Subreddit](https://www.reddit.com/r/AIDevelopers/)
-- [Machine Learning for Coding Course](https://www.coursera.org/learn/machine-learning-for-coding)
+- [chatGPT for coding Subreddit](https://www.reddit.com/r/ChatGPTCoding/)
+- 
 
 By embracing these AI-powered tools and following this comprehensive guide, your development team can unlock unprecedented levels of productivity and innovation. The future of coding is here – it's time to adapt, learn, and thrive in this new AI-augmented landscape.
