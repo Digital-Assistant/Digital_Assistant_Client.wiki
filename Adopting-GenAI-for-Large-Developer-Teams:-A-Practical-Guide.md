@@ -161,7 +161,7 @@ Implementing GenAI tools across a large development team requires a structured a
 
 ### Workshop Structure
 
-- **Duration**: 2 hours
+- **Duration**: 2.5 hours
 - **Target Audience**: Team leads, technical managers, and senior programmers, DevOps engineers, and security specialists
 
 ### Key Focus Areas
@@ -174,30 +174,29 @@ Implementing GenAI tools across a large development team requires a structured a
 
 ### Workshop Flow
 
-1. **Advanced CI/CD Optimization (60 minutes)**: Improve build scripts and deployment configs with AI.
-2. **Security Audit and Enhancement (60 minutes)**: Use AI to identify and fix security vulnerabilities.
-3. **New Technology Integration Exercise (60 minutes)**: Integrate an unfamiliar technology (e.g., Redis, Elasticsearch) using AI assistance.
-4. **Agentic AI Demonstration (45 minutes)**: Showcase advanced AI capabilities with agentic frameworks.
+1. **Advanced CI/CD Optimization (30 minutes)**: Improve build scripts and deployment configs with AI.
+2. **Security Audit and Enhancement (30 minutes)**: Use AI to identify and fix security vulnerabilities.
+3. **New Technology Integration Exercise (30 minutes)**: Integrate an unfamiliar technology (e.g., Redis, Elasticsearch) using AI assistance.
+4. **Agentic AI Demonstration (30 minutes)**: Showcase advanced AI capabilities with agentic frameworks.
 5. **Brainstorming Future Applications (15 minutes)**: Discuss potential innovative uses of AI in development.
 
 ### Encouraging Innovation
 
-- Set up an internal knowledge base for AI-assisted development techniques.
-- Create challenges or hackathons centered around creative AI tool usage.
+- Share Best Practices among the team
+- Encourage developers to be inquisitive about best practices and to keep pushing the tool for more improvements
 - Recognize and reward team members who develop innovative AI-assisted workflows.
 
 ## 7. Best Practices for Implementation
 
-- Adopt a gradual, incremental approach to AI tool integration.
+- Adopt a gradual, incremental approach to AI tool integration. Develop [SOPs](https://github.com/Digital-Assistant/Digital_Assistant_Client/discussions/459#discussioncomment-7773087) and implement them for every new ticket/commit.
 - Encourage regular practice and peer teaching.
 - Stay informed about new features and capabilities of AI coding assistants.
-- Integrate AI-assisted coding into code review processes.
 - Develop team-specific guidelines for AI tool usage.
 
 ## 8. Challenges and Considerations
 
 - **Output Verification**: Always review and test AI-generated code thoroughly.
-- **Security and Privacy**: Never expose sensitive source code to external AI tools without proper vetting.
+- **Security and Privacy**: Check Assistant's security and privacy before exposing your source code.
 - **Legal Considerations**: Consult legal advice for code generation practices, especially for proprietary projects.
 - **Skill Development Balance**: Ensure junior developers still learn fundamental coding skills alongside AI usage.
 
@@ -222,8 +221,10 @@ Remember, the key to success lies not just in the tools themselves, but in how e
 ## 12. Additional Resources
 
 - [GitHub Copilot Documentation](https://docs.github.com/en/copilot)
-- [Prompt Engineering Guide](https://www.promptingguide.ai/)
+- https://www.coursera.org/specializations/prompt-engineering
 - [chatGPT for coding Subreddit](https://www.reddit.com/r/ChatGPTCoding/)
-- 
+- https://sourcegraph.com/docs/tutorials#cody
+- https://codeium.com/chat
+- [Prompt Engineering Guide](https://www.promptingguide.ai/)
 
-By embracing these AI-powered tools and following this comprehensive guide, your development team can unlock unprecedented levels of productivity and innovation. The future of coding is here – it's time to adapt, learn, and thrive in this new AI-augmented landscape.
+By embracing these AI-powered tools and following this comprehensive guide, your development team can unlock unprecedented levels of productivity and innovation. Hope this guide helps you to adapt, learn, and thrive in this new AI-augmented landscape.
