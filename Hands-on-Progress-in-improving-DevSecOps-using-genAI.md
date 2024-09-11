@@ -4,7 +4,7 @@ In the process we have experimented with this in trying to improve various aspec
 We have documented some parts and will continue to document more as we find time. We will keep updating this document. Please visit at regular intervals (weekly or fortnightly).
 
 Here is an overview of the journey:
-1. Code Hygiene: Documentation, Unit Tests, Error Handling, Validations
+1. [Code Hygiene: Documentation, Unit Tests, Error Handling, Validations](https://github.com/Digital-Assistant/Digital_Assistant_Client/wiki/Double-the-Productivity-of-Large-Developer-Teams-by-Adopting-GenAI:-A-Practical-Guide#4-phase-1-best-practices-workshop-65-productivity-improvement)
 2. Performance optimisations: Optimising speed, memory usage and/or IO
 3. Framework configuration (React, node etc but applicable to any frameworks like laravel or Rails, springboot etc): Caching, security, general best practices 
 4. Docker files: We created dockerfiles and used genAI to improve security and implment general best practices
