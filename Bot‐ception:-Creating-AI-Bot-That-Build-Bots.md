@@ -10,8 +10,8 @@ If you've been tinkering with Large Language Models (LLMs) like ChatGPT, you kno
 - [Enter Bot-Inception](#enter-bot-inception)
 - [Building the Persona-Creating Bot](#building-the-persona-creating-bot)
   - [The Magic Prompt](#the-magic-prompt)
-- [Why I think this will end up in most Agentic AI frameworks](#why-this-matters-for-agentic-ai)
-- [Why You'll Love Bot-Inception](#why-youll-love-bot-inception)
+- [Why I think this will end up in most Agentic AI frameworks](#why-i-think-this-will-end-up-in-most-agentic-ai-frameworks)
+- [Why You'll will eventually use Bot-Inception](#why-youll-will-eventually-use-bot-inception)
 - [Looking Ahead](#looking-ahead)
 - [Wrapping Up](#wrapping-up)
 
@@ -84,7 +84,7 @@ No more pre-defining every possible bot you might need. Let Bot-Inception handle
 
 With a diverse range of specialized bots available at a moment’s notice, your AI system can approach problems from multiple angles, making solutions more robust and comprehensive.
 
-#### Some Real-World Possibilities (The below example is NOT from an LLM.)
+#### Some Real-World Possibilities 
 
 Imagine you have access to a generic Agentic Framework but you need to create a marketing campaign. Using the Bot-ception approach, hopefully the framework will spin up different bots specialising in different functions of a campaign i.e. 
 - Marketing Director / Campaign Manager
