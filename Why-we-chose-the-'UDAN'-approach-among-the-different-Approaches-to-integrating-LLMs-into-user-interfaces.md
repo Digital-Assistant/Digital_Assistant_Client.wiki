@@ -43,6 +43,8 @@ By abstracting application interfaces into conversational interactions, UDAN is 
 
 UDAN's unique combination of LLM-powered natural language interactions and seamless integration with existing UI/UX is a future-proof architecture that can evolve with the underlying application and genAI technology. Combined with the Open Source commitment of UDAN, this means that businesses can adopt UDAN with confidence, knowing that their digital adoption strategy will remain effective and relevant for years to come.
 
+We have observed that with the increase in computing power, more and more computing power can be dedicated to User INterfaces. PunchCards -> TTY -> terminal -> Desktop -> VR/AR etc. I think UDAN is a logical next step in this progression.
+
 ## Conclusion
 
 UDAN's innovative approach to digital adoption, leveraging genAI and natural language abstraction, is set to transform the way users interact with software. By preserving and enhancing existing UI/UX investments, accelerating user proficiency, and providing contextual in-app assistance, UDAN offers SaaS companies a powerful tool for driving growth and customer success.
