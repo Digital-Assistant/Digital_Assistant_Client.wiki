@@ -21,7 +21,7 @@ In today's rapidly evolving digital landscape, users often struggle with the "Fe
         1. Limitation: The action sequences in UDAN are static.
 1. genAI to the rescue: to build a very sophisticated approach to understand variations in user queries and dynamically modify and execute the existing, appropriate static sequences in UDAN.
 
-![Agentic UDAN](https://github.com/user-attachments/assets/c630e95e-d52e-4dd1-9d50-dfa8fd041f12)
+![Agentic UDAN](https://github.com/user-attachments/assets/658e3027-5964-416c-bb53-8fd737c69b39)
 
 ## Current Status
 Core Platform is in production. genAI integration is in active development. We expect to relase a public Beta of genAI integration in November 2024. (Our technical discussions regarding genAI integration are linked in the Appendix section of the gDrive document.)
