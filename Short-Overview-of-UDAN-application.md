@@ -3,6 +3,9 @@
 ## Introduction
 UDAN (Universal Digital Agent by Nistapp) is a groundbreaking, open-source Digital Adoption Platform that harnesses the power of generative AI to transform how users interact with software. By seamlessly integrating with existing user interfaces, UDAN creates an intuitive, accessible experience for users of all skill levels, while offering compelling benefits for businesses and developers alike. UDAN is also the worlds first and only genAI powered Digital Adoption Platform.
 
+#### Note: This is a short note providing an overview of this project. If you find this interesting, [Please click here for full details](https://docs.google.com/document/d/1ImMNcmPINudL2b7q4Qqp8cRk9DdvAYzTrTrdOt6NAKU/edit?usp=sharing)
+
+
 ## Problem
 
 In today's rapidly evolving digital landscape, users often struggle with the "Featuritis Curve" - a phenomenon where the increasing number of features in software leads to steep learning curves, complex interfaces, and user frustration. This complexity barrier hinders digital adoption, productivity, and accessibility for non-technical users and even challenges experienced developers.
@@ -70,7 +73,7 @@ Core Platform is in production. genAI integration is in active development. We e
 1. Final Phase: Enabling complex task completion through natural language instructions
 
 ## Open Source Commitment
-UDAN is fully open-source under the AGPL license (since its inception more than 2 years back), reflecting our dedication to transparency, collaboration, and community-driven innovation. By choosing the Gitcoin route, we aim to create a project that truly serves and is led by its community.
+UDAN is fully open-source under the AGPL license (since its inception more than 2 years back), reflecting our dedication to transparency, collaboration, and community-driven innovation. By choosing the Gitcoin route, we aim to create a project that truly serves and is led by its community. [Github Project](https://github.com/Digital-Assistant)
 
 Learn More: [[Link to full gitcoin application on gDrive](https://docs.google.com/document/d/1ImMNcmPINudL2b7q4Qqp8cRk9DdvAYzTrTrdOt6NAKU/edit?usp=sharing)]
 
@@ -86,3 +89,5 @@ Your contribution to our Gitcoin grant will help fuel the development of this tr
 Join us in our mission to revolutionize digital interactions and create a more inclusive, empowering future for all. Imagine a world where a curious child in a remote village can access educational applications in their native language, an elderly person can navigate complex government services with ease, and a young entrepreneur from an underserved community can harness the power of AI to build their business. 
 
 By supporting UDAN, you're not just funding a project; you're investing in a vision of a world where everyone, regardless of their age, education, or background, can participate fully in the digital landscape. Your contribution will help us break down barriers to digital access, foster collaborative innovation, and inspire a new generation of open-source projects that put people first. Together, we can build a future where technology is not a source of division but a tool for inclusivity, empowerment, and positive change.
+
+If you find this interesting, [Please click here for full details](https://docs.google.com/document/d/1ImMNcmPINudL2b7q4Qqp8cRk9DdvAYzTrTrdOt6NAKU/edit?usp=sharing)
