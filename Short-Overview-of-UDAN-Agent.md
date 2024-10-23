@@ -3,7 +3,7 @@
 ## Introduction
 UDAN (Universal Digital Agent by Nistapp) is a groundbreaking, open-source Digital Adoption Platform that harnesses the power of generative AI to transform how users interact with software. By seamlessly integrating with existing user interfaces, UDAN creates an intuitive, accessible experience for users of all skill levels, while offering compelling benefits for businesses and developers alike. UDAN is also the worlds first and only genAI powered Digital Adoption Platform.
 
-#### Note: This is a short note providing an overview of this project. If you find this interesting, [Please click here for full details](https://docs.google.com/document/d/1ImMNcmPINudL2b7q4Qqp8cRk9DdvAYzTrTrdOt6NAKU/edit?usp=sharing)
+**Note:** This is a short note providing an overview of this project. If you find this interesting, [Please click here for full details](https://docs.google.com/document/d/1ImMNcmPINudL2b7q4Qqp8cRk9DdvAYzTrTrdOt6NAKU/edit?usp=sharing)
 
 
 ## Problem
