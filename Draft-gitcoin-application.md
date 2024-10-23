@@ -1,7 +1,17 @@
-# UDAN: Revolutionizing Digital Adoption with AI-Powered Accessibility
+# UDAN: Revolutionizing Digital Inclusivity with AI-Powered Accessibility
 
 ## Introduction
 UDAN (Universal Digital Agent by Nistapp) is a groundbreaking, open-source Digital Adoption Platform that harnesses the power of generative AI to transform how users interact with software. By seamlessly integrating with existing user interfaces, UDAN creates an intuitive, accessible experience for users of all skill levels, while offering compelling benefits for businesses and developers alike.
+
+## Problem
+
+## Solution
+
+## Current Status
+Core Platform is ni production. genAI integration in development. 
+
+### Try it now !!
+
 
 ## Key Features
 
