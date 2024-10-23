@@ -3,7 +3,7 @@
 ## Introduction
 UDAN (Universal Digital Agent by Nistapp) is a groundbreaking, open-source Digital Adoption Platform that harnesses the power of generative AI to transform how users interact with software. By seamlessly integrating with existing user interfaces, UDAN creates an intuitive, accessible experience for users of all skill levels, while offering compelling benefits for businesses and developers alike. UDAN is also the worlds first and only genAI powered Digital Adoption Platform.
 
-**Note:** This is a short note providing an overview of this project. If you find this interesting, [Please click here for full details](https://docs.google.com/document/d/1ImMNcmPINudL2b7q4Qqp8cRk9DdvAYzTrTrdOt6NAKU/edit?usp=sharing)
+**Note:** This is a short note providing an overview of this project. If you find this interesting, [[Link to full Gitcoin Grant Application on gDrive](https://docs.google.com/document/d/1ImMNcmPINudL2b7q4Qqp8cRk9DdvAYzTrTrdOt6NAKU/edit?usp=sharing)]
 
 
 ## Problem
@@ -75,7 +75,7 @@ Core Platform is in production. genAI integration is in active development. We e
 ## Open Source Commitment
 UDAN is fully open-source under the AGPL license (since its inception more than 2 years back), reflecting our dedication to transparency, collaboration, and community-driven innovation. By choosing the Gitcoin route, we aim to create a project that truly serves and is led by its community. [Github Project](https://github.com/Digital-Assistant)
 
-Learn More: [[Link to full gitcoin application on gDrive](https://docs.google.com/document/d/1ImMNcmPINudL2b7q4Qqp8cRk9DdvAYzTrTrdOt6NAKU/edit?usp=sharing)]
+Learn More: [Link to our commitment to Open Source (google Drive)](https://docs.google.com/document/d/1ImMNcmPINudL2b7q4Qqp8cRk9DdvAYzTrTrdOt6NAKU/edit#bookmark=id.59p2dtsfmvam)
 
 ## Get Involved
 
@@ -90,4 +90,4 @@ Join us in our mission to revolutionize digital interactions and create a more i
 
 By supporting UDAN, you're not just funding a project; you're investing in a vision of a world where everyone, regardless of their age, education, or background, can participate fully in the digital landscape. Your contribution will help us break down barriers to digital access, foster collaborative innovation, and inspire a new generation of open-source projects that put people first. Together, we can build a future where technology is not a source of division but a tool for inclusivity, empowerment, and positive change.
 
-If you find this interesting, [Please click here for full details](https://docs.google.com/document/d/1ImMNcmPINudL2b7q4Qqp8cRk9DdvAYzTrTrdOt6NAKU/edit?usp=sharing)
+If you find this interesting, [Please click here for the full Gitcoin Grant Application](https://docs.google.com/document/d/1ImMNcmPINudL2b7q4Qqp8cRk9DdvAYzTrTrdOt6NAKU/edit?usp=sharing)
