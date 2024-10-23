@@ -45,11 +45,17 @@ Core Platform is in production. genAI integration is in active development. We e
 - Increased user engagement and productivity
 - Lower support burden and improved customer success
 
+![UDAN_Customer_Success](https://github.com/user-attachments/assets/c3a50181-2115-4dff-b78c-103f4847fa07)
+
+
 ## Benefits to individual users
 
 1. Use sequences created by the worldwide user community
 1. Easily create sequences for common tasks and share it with your family, friends, community and the world at large.
 1. **Continuous Improvement**: Through community feedback and usage patterns, UDAN constantly evolves to better serve its users.
+
+![UDAN_Replaces_FAQs](https://github.com/user-attachments/assets/ddcbbdbb-341f-47bd-9b16-6899d3618eff)
+
 
 ## Target Audience
 
