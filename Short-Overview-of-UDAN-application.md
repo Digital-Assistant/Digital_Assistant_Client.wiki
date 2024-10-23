@@ -6,7 +6,7 @@ UDAN (Universal Digital Agent by Nistapp) is a groundbreaking, open-source Digit
 ## Problem
 
 In today's rapidly evolving digital landscape, users often struggle with the "Featuritis Curve" - a phenomenon where the increasing number of features in software leads to steep learning curves, complex interfaces, and user frustration. This complexity barrier hinders digital adoption, productivity, and accessibility for non-technical users and even challenges experienced developers.
-![Challenges in Usability](https://drive.google.com/file/d/1lkvSMcvzNwvJTLDPh-3V3Jk4srqjk-ic/view?usp=sharing)
+![Challenges in Usability](https://github.com/user-attachments/assets/fee053aa-7a41-4c0d-be52-a1da53d5eb16)
 
 ## Solution
 
@@ -17,6 +17,8 @@ In today's rapidly evolving digital landscape, users often struggle with the "Fe
         1. Multilingual version: [Digital Assistant demo on vantagecircle - global multilingual support enabled](https://www.youtube.com/watch?v=Iz2WgKY0fhc) As you can see, this is pretty useful even without genAI. Adding genAI turbo charges UDAN’s core purpose of understanding user intent and executing on that intent.
         1. Limitation: The action sequences in UDAN are static.
 1. genAI to the rescue: to build a very sophisticated approach to understand variations in user queries and dynamically modify and execute the existing, appropriate static sequences in UDAN.
+
+![Agentic UDAN](https://github.com/user-attachments/assets/c630e95e-d52e-4dd1-9d50-dfa8fd041f12)
 
 ## Current Status
 Core Platform is in production. genAI integration is in active development. We expect to relase a public Beta in November 2024. 
