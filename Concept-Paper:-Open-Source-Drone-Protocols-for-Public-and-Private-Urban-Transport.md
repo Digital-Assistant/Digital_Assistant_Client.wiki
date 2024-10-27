@@ -159,3 +159,11 @@ The Open Source Drone Protocols for Public Transport project presents a revoluti
 This ambitious project will require substantial technological development, regulatory changes, and public acceptance to become a reality. However, by creating an open, collaborative framework, we believe we can accelerate the development of safe, efficient, and accessible urban air mobility.
 
 We welcome contributions, discussions, and feedback from the community as we work towards this exciting future of urban transportation.
+
+## What more and LLMs/genAI do ?
+
+I could ask stuff like:
+1. Skills and Personnel to staff the project. Maybe even hire the exact person by letting an LLM crawl LinkedIN.
+2. Design tools and software required by various team members.
+3. Rough Dependency graphs (genAI won't be good at precision on these things.) 
+4. Rough Project planning (Agentic might be more productive here.)
