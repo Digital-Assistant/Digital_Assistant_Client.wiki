@@ -2,7 +2,7 @@ In this follow-up article, we'll examine effect of a simpler prompt to refactor 
 
 "_****Refactor webpack.config.js file to follow best practices. You may create new files as required.****_"
 
-Part 1 here: https://github.com/Digital-Assistant/Digital_Assistant_Client/wiki/Draft:-Experiment:-Improving-webpack-Configuration-with-openDevin-and-Sonnet-3.5-200k 
+[Part 1 here](https://github.com/Digital-Assistant/Digital_Assistant_Client/wiki/Experiment:-Improving-webpack-Configuration-with-openDevin-and-Sonnet-3.5-200k) 
 
 ## Key Differences
 
