@@ -12,4 +12,5 @@ Here is an overview of the journey:
     1. We used genAI to improve security in the configurations file: ngnix, mariaDB, typescript, elastic, keycloak and so on. i.e. hardening each independent piece of the software solution. (Also hardened all our dockers.)
     1. We do not know too much about pen-testing and other stuff. We are using genAI to set up a separate security testing stage in our CI/CD pipeline. 
     1. Our aim is to take help from genAI to implement the full security best practices as described here: https://github.com/OWASP/wstg/tree/master/document 
-1. CI/CD: We have a very rudimentary CI/CD process but we already used genAI to improve our build files. We will be using genAI to configure a CI/CD best practices.
+1. CI/CD: We have a very rudimentary CI/CD process but we already used genAI to improve some of our project (and build) files. We will continue to improve this using genAI to optimise CI/CD.
+    1. [Improving webpack](https://github.com/Digital-Assistant/Digital_Assistant_Client/wiki/Using-LLMs-to-improve-Build-Process)
