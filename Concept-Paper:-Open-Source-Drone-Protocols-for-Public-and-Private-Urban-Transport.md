@@ -160,7 +160,7 @@ This ambitious project will require substantial technological development, regul
 
 We welcome contributions, discussions, and feedback from the community as we work towards this exciting future of urban transportation.
 
-## What more and LLMs/genAI do ?
+## What more can LLMs/genAI do ?
 
 I could ask stuff like:
 1. Skills and Personnel to staff the project. Maybe even hire the exact person by letting an LLM crawl LinkedIN.
