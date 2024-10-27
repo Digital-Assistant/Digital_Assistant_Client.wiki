@@ -6,3 +6,5 @@
 6. Upgrade elastic ? 
 7. Current monolithic app to npm package or even standalone package
 8. Aid in implementing OWASP ZAP for our site.
+9. Upgrading language versions of applications
+10. Upgrading library versions used in projects
