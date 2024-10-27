@@ -4,6 +4,7 @@ In the process we have experimented with this in trying to improve various aspec
 We have documented some parts and will continue to document more as we find time. We will keep updating this document. Please visit at regular intervals (weekly or fortnightly).
 
 Here is an overview of the journey:
+1. [LLMs/genAI for creating "state of the art" Software Architecture](https://github.com/Digital-Assistant/Digital_Assistant_Client/wiki/Revolutionizing-Software-Architecture-with-LLMs:-A-Concept-Paper-(and-potential-my-next-Open-Source-Project))
 1. [Code Hygiene: Documentation, Unit Tests, Error Handling, Validations](https://github.com/Digital-Assistant/Digital_Assistant_Client/wiki/Double-the-Productivity-of-Large-Developer-Teams-by-Adopting-GenAI:-A-Practical-Guide#4-phase-1-best-practices-workshop-65-productivity-improvement)
 1. Performance optimisations: Optimising speed, memory usage and/or IO
 1. Framework configuration (React, node etc but applicable to any frameworks like laravel or Rails, springboot etc): Caching, security, general best practices 
@@ -14,3 +15,5 @@ Here is an overview of the journey:
     1. Our aim is to take help from genAI to implement the full security best practices as described here: https://github.com/OWASP/wstg/tree/master/document 
 1. CI/CD: We have a very rudimentary CI/CD process but we already used genAI to improve some of our project (and build) files. We will continue to improve this using genAI to optimise CI/CD.
     1. [Improving webpack](https://github.com/Digital-Assistant/Digital_Assistant_Client/wiki/Using-LLMs-to-improve-Build-Process)
+1. [Advanced genAI: Creating specialised Bots for each aspect - Typescript-expert, Node-expert, React-expert etc.](https://github.com/Digital-Assistant/Digital_Assistant_Client/wiki/Bot%E2%80%90ception:-Creating-AI-Bot-That-Build-Bots)
+1. [Placeholder for future DevSecOps improvement with LLMs/genAI](https://github.com/Digital-Assistant/Digital_Assistant_Client/wiki/Placeholder-for-list-of-stuff-to-do-with-LLMs)
