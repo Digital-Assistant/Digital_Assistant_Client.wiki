@@ -1,1 +1,3 @@
 Welcome to the Digital_Assistant_Client wiki!
+
+1. [genAI completely disrupting DevCesOps](https://github.com/Digital-Assistant/Digital_Assistant_Client/wiki/Pracical-Guide-to-improving-Enterprise-DevSecOps-using-genAI) 
