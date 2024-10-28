@@ -7,7 +7,7 @@ Here is an overview of the journey:
 1. **Architecture:** [Experimental: LLMs/genAI for creating "state of the art" Software Architecture](https://github.com/Digital-Assistant/Digital_Assistant_Client/wiki/Revolutionizing-Software-Architecture-with-LLMs:-A-Concept-Paper-(and-potential-my-next-Open-Source-Project))
 1. **Code Hygiene:** [Documentation, Unit Tests, Error Handling, Validations](https://github.com/Digital-Assistant/Digital_Assistant_Client/wiki/Double-the-Productivity-of-Large-Developer-Teams-by-Adopting-GenAI:-A-Practical-Guide#4-phase-1-best-practices-workshop-65-productivity-improvement)
 1. **Code Improvements:** [Refactoring existing code, Performance optimisations, Optimising speed, memory usage and/or IO](https://github.com/Digital-Assistant/Digital_Assistant_Client/wiki/Double-the-Productivity-of-Large-Developer-Teams-by-Adopting-GenAI:-A-Practical-Guide#5-phase-2-optimizations-and-code-generation-workshop-50-productivity-improvement)
-1. **Code Generation:** Generate new code from scratch. Better prompting produces better results.
+1. **Code Generation:** Generate new code from scratch. Separating the hype from reality. Better prompting produces better results.
 1. **Framework configuration:** React, node etc but applicable to any frameworks like laravel or Rails, springboot etc. Caching, security, general best practices 
 1. **Docker files:** We created dockerfiles and used genAI to improve security and implment general best practices
 1. **Security:** 
