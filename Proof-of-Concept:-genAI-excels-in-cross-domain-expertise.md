@@ -8,3 +8,4 @@ The more 'cross-domain', the better. Below are some Examples:
 1. Placeholder for more such examples.
 1. A short summary comparison of top commercial models. 
 ![image](https://github.com/user-attachments/assets/e247aafa-19ed-46f8-b961-ad705e31d895)
+![image](https://github.com/user-attachments/assets/5f0ee281-2672-4799-9d50-2bc9bdd6f229)
