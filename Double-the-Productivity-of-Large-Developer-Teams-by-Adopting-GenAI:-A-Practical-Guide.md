@@ -155,6 +155,7 @@ Implementing GenAI tools across a large development team requires a structured a
 3. **Refactoring Exercise (20 minutes)**: Apply AI-suggested refactoring to a sample codebase.
 4. **API Integration Challenge (30 minutes)**: Use AI to integrate a mock external API.
 5. **Discussion and Best Practices Sharing (20 minutes)**: Team members share insights and tricks discovered.
+6. **Risks in 'generating' code in Enterprise Context**: There are many risks in using LLMs to generate Enterprise ready code. As a rule of thumb, do not do use LLMs to generate production code unless you are already a senior developer and have the skill to spot these issues. [Placeholder for details](https://github.com/Digital-Assistant/Digital_Assistant_Client/wiki/(Placeholder)-Risks-(and-Mitigation-Strategies)-of-using-LLMs-for-generating-code-for-Enterprise-Production-Deployments)
 
 ### Continuous Improvement
 
