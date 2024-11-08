@@ -9,9 +9,11 @@ Here is an overview of the journey:
 1. **Code Improvements:** [Refactoring existing code, Performance optimisations, Optimising speed, memory usage and/or IO](https://github.com/Digital-Assistant/Digital_Assistant_Client/wiki/Double-the-Productivity-of-Large-Developer-Teams-by-Adopting-GenAI:-A-Practical-Guide#5-phase-2-optimizations-and-code-generation-workshop-50-productivity-improvement)
 1. **Code Generation:** Generate new code from scratch. Separating the hype from reality. Better prompting produces better results.
 1. **Framework configuration:** React, node etc but applicable to any frameworks like laravel or Rails, springboot etc. Caching, security, general best practices 
+    1. [Improve "tsconfig.json" to general best practices and improved security](https://github.com/Digital-Assistant/Digital_Assistant_Client/wiki/Enhancing-Configuration-with-GenAI:-A-Case-Study-in-Optimizing-%22tsconfig.json%22-for-TypeScript)
 1. **Docker files:** We created dockerfiles and used genAI to improve security and implment general best practices
 1. **Security:** 
     1. We used genAI to improve security in the configurations file: ngnix, mariaDB, typescript, elastic, keycloak and so on. i.e. hardening each independent piece of the software solution. (Also hardened all our dockers.)
+        1. [Improve "tsconfig.json" to general best practices and improved security (Repeat of above link)](https://github.com/Digital-Assistant/Digital_Assistant_Client/wiki/Enhancing-Configuration-with-GenAI:-A-Case-Study-in-Optimizing-%22tsconfig.json%22-for-TypeScript)
     1. We do not know too much about pen-testing and other stuff. We are using genAI to set up a separate security testing stage in our CI/CD pipeline. 
     1. Our aim is to take help from genAI to implement the full security best practices as described here: https://github.com/OWASP/wstg/tree/master/document 
 1. CI/CD: We have a very rudimentary CI/CD process but we already used genAI to improve some of our project (and build) files. We will continue to improve this using genAI to optimise CI/CD.
