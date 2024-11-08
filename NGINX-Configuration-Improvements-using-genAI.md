@@ -1,5 +1,3 @@
-# NGINX Configuration Improvements using genAI
-
 ## Introduction
 While we have been using ngnix for ages, we never really found 'well engineered' ngnix configuration. We did read the manuals and did the best we could but we knew that we needed to improve even further to general best practices. Before genAI, we read a lot of articles on the web and implemented the recommendations but always had nagging doubts if we really did the best. "How qualified were the authors of those articles? ... What if they missed something important? ....". We could never confidently assess if our configuration was adequate or not.
 genAI helped us spot gaps in our configuration and also guided us in getting to a fairly robust ngnix configuration file.
