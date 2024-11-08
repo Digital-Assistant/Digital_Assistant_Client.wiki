@@ -15,4 +15,5 @@ While we listed some prompting tips below, we strongly recommend a formal course
 1. Remember to thoroughly read up the official documentation of the package relating to the suggestions from genAI. i.e. Typescript official documentation in this case.
 1. Try and make incremental changes to help you debug. Try to avoid bulk updates. If genAI gave you 5 improvements, first implement just the first suggestion and compile the project. Then, implement the second and compile the project and so on... This approach will help you accurately diagnose errors, irrelevant changes and genAI hallucinations.
  
-## TODO: Tips when generating unit tests, performance optimisations for code etc.
+## TODO: 
+Tips when generating unit tests, performance optimisations for code etc.
