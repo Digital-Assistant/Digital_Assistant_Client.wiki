@@ -23,4 +23,5 @@ Here is an overview of the journey:
     1. [Improving webpack](https://github.com/Digital-Assistant/Digital_Assistant_Client/wiki/Using-LLMs-to-improve-Build-Process)
     1. [Needs more documentation](https://github.com/Digital-Assistant/Digital_Assistant_Client/wiki/Double-the-Productivity-of-Large-Developer-Teams-by-Adopting-GenAI:-A-Practical-Guide#6-phase-3-advanced-and-cutting-edge-workshop-unquantified-but-estimated-100-productivity-improvement)
 1. **Advanced genAI:** [Creating specialised Bots for each aspect - Typescript-expert, Node-expert, React-expert etc.](https://github.com/Digital-Assistant/Digital_Assistant_Client/wiki/Bot%E2%80%90ception:-Creating-AI-Bot-That-Build-Bots)
+1. **Prompting is important:** [Tips on becoming better at prompting](https://github.com/Digital-Assistant/Digital_Assistant_Client/wiki/Some-tips-on-prompting-to-improve-DevSecOps)
 1. **More to come:** [Placeholder for future DevSecOps improvement with LLMs/genAI](https://github.com/Digital-Assistant/Digital_Assistant_Client/wiki/Placeholder-for-list-of-stuff-to-do-with-LLMs)
