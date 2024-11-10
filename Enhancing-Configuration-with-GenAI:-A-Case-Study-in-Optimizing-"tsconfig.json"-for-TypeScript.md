@@ -4,6 +4,9 @@ In our ongoing series about leveraging LLMs and Generative AI in enterprise soft
 ## Background
 Though we have shifted from Javascript to Typescript a few years ago, we are self taught with the associated gaps in adopting best practices. When we started adopting genAI to improve productivity in this project, we decided to use it to improve all configuration files across this project. I think we were quite successful in getting to a world-class configuration file with just 20-30 mins of working with genAI.
 
+## Quantitative benefit of improving tsconfig
+[Improving tsconfig alone improves productivity by +20%](https://github.com/Digital-Assistant/Digital_Assistant_Client/wiki/Quantitative-benefits-of-tsconfig-improvements-~-20%25-%E2%80%90-30%25)
+
 ## Original Configuration Analysis
 
 ```json
