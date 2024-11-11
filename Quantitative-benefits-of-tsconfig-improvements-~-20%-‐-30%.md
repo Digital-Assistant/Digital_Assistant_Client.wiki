@@ -2,6 +2,7 @@
 
 ## Note:
 I did not have the resources to arrive at a quantitative estitmate of the benefits and asked perplexity. 
+TODO: Verify the estimations with some real data from our own projects. We should be able to measure (with some error margin) some of the time improvements. We need to report and analyse the 'before' and 'after' scenarios.
 
 ## Prompt:
 Below our original tsconfig files and the final tsconfig file after genAI improvements. What aspects should we look at to quantitatively estimate the benefits to productivity ? First list the items or aspects we should look at and then try to arrive at a quantitative estimate. Cite sources for all your assumptions and findings.
