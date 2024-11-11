@@ -2,6 +2,7 @@
 
 ## Note:
 I did not have the resources to arrive at a quantitative estitmate of the benefits and asked perplexity. 
+
 TODO: Verify the estimations with some real data from our own projects. We should be able to measure (with some error margin) some of the time improvements. We need to report and analyse the 'before' and 'after' scenarios.
 
 ## Prompt:
