@@ -207,6 +207,8 @@ Though we have shifted from Javascript to Typescript a few years ago, we are sel
 - IDE support improvements
 - CI/CD pipeline integration
 
+### TODO: Placeholder for prompts used in this process
+
 ## Conclusion
 The AI-enhanced TypeScript configuration demonstrates significant improvements in project structure, build performance, and type safety. These enhancements were implemented in a *few hours* and provide a solid foundation for enterprise-scale TypeScript development while improving team productivity and code quality.
 Without genAI, it would have taken us days (if not weeks) to get to this level of professionalism. For sanity AND for our own understanding, we did read up on the configurations suggested by genAI. It is important to thoroughly understand and test/validate genAI output before we accept its recommendation. I think we can improve this further by asking genAI to improve security.
@@ -217,7 +219,5 @@ Without genAI, it would have taken us days (if not weeks) to get to this level o
 - Iterate on improvements
 - Update documentation
 - [TODO: Enhance this tsconfig for additional security](https://github.com/Digital-Assistant/Digital_Assistant_Client/issues/543#issue-2643675567)
-
-## TODO: Placeholder for prompts used in this process
 
 This improved configuration shows how GenAI can help create more robust and maintainable TypeScript projects, particularly beneficial for large enterprise teams working on complex applications.
