@@ -218,5 +218,6 @@ Without genAI, it would have taken us days (if not weeks) to get to this level o
 - Update documentation
 - [TODO: Enhance this tsconfig for additional security](https://github.com/Digital-Assistant/Digital_Assistant_Client/issues/543#issue-2643675567)
 
+## TODO: Placeholder for prompts used in this process
 
 This improved configuration shows how GenAI can help create more robust and maintainable TypeScript projects, particularly beneficial for large enterprise teams working on complex applications.
