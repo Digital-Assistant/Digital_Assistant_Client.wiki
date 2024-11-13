@@ -148,7 +148,7 @@ const config: Config = {
 - Fewer testing-related blockers
 - Improved collaboration
 
-## Placeholder for prompts used in this process
+### TODO: Placeholder for prompts used in this process
 
 ## Conclusion
 We are novices at using Jest with associated inefficiencies and lack of knowledge of best practices. We wanted to improve this but as is very understandable, we kept postponing it. The genAI-enhanced Jest configuration represents a significant improvement in configuration and probably got done in about 1-2 hours. This config is now a fairly robust foundation for large team collaboration, ensuring consistent and efficient testing practices across the board. We of course spent time to understand the suggestions before implementing them. We love the fact that genAI helped us to get from novice to 'professional' levels in days and week. 
