@@ -14,6 +14,7 @@ If you've been tinkering with Large Language Models (LLMs) like ChatGPT, you kno
 - [Why You'll will eventually use Bot-Inception](#why-youll-will-eventually-use-bot-inception)
 - [Looking Ahead](#looking-ahead)
 - [Wrapping Up](#wrapping-up)
+- [Appendix](#Appendix)
 
 ## The Journey So Far
 
@@ -133,3 +134,6 @@ Whether you're managing a solo project or running a large team, Bot-Inception ca
 I think you should start using it as soon as you can manage.
 
 Happy bot-building!
+
+## Appendix
+- [List of bots we built for ourseleves](https://github.com/Digital-Assistant/Digital_Assistant_Client/wiki/List-of-bots-that-we-created-for-ourselves-(and-use-frequently))
