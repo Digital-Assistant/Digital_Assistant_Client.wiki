@@ -1,11 +1,12 @@
-We have been using genAI extensively since the mid/late 2023 in developing this product.
+We have been using genAI extensively since the mid/late 2023 in developing this Digital Assistant.
 In the process we have experimented with genAI (and coding assistants) in trying to improve various aspects our of engineering process.  
 
-We have documented some parts and will continue to document more as we find time. We will keep updating this document. Please visit at regular intervals (weekly or fortnightly).
+Below is the documentation of our process, findings and results. We will keep updating this document. Please visit at regular intervals (weekly or fortnightly).
 
 ## Executive Summary
 While many organizations focus on GenAI's code generation and cost-reduction potential, its true enterprise value lies in systematic quality enhancement across the software development lifecycle to world-class standards. Our analysis shows that a structured implementation approach can significantly elevate development standards and team capabilities while ensuring long-term sustainability. 
-This article presents a strategic framework for using GenAI to enhance every aspect of DevSecOps while maintaining and empowering existing teams. Taking into account both the velocity of development and the quality of the output, it is trivial to demonstrate that we have easily improved productivity by 2x to 3x.  
+In some specific areas (like Jest, Security), we went from novice-level output to world-class output with negligible increase in time. In these areas, we would not have been able to get this world-class output at all without genAI. We will have to estimate +10x productivity improvement in these areas.
+This wiki manual presents a strategic framework for using GenAI to enhance every aspect of DevSecOps while maintaining and empowering existing teams. Taking into account both the velocity of development and the quality of the output, it is trivial to demonstrate that we have easily improved productivity by 2x to 3x. The biggest improvements we see are in quality and security. 
 
 ## The Quality-First Paradigm
 
@@ -56,7 +57,7 @@ Best Practices     | 3-4 years       | 6 months (This is the most dramatic impro
 ### 3. Long-term Business Value
 - Reduced maintenance costs through better initial quality
 - Lower incident rates in production
-- Improved team capability and consistency
+- Improved team capability and consistency (Every developer can become a 4x-5x developer if not the mythical 10x developer.)
 - Enhanced security posture across applications
 
 ## Implementation Framework
