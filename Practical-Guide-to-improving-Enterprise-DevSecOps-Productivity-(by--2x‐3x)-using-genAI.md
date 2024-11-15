@@ -4,7 +4,7 @@ In the process we have experimented with genAI (and coding assistants) in trying
 Below is the documentation of our process, findings and results. We will keep updating this document. Please visit at regular intervals (weekly or fortnightly).
 
 ## Executive Summary
-- While many organizations focus on GenAI's code generation and cost-reduction potential, its true enterprise value lies in systematic quality enhancement across the software development lifecycle to world-class standards. 
+- While many organizations focus on GenAI's code generation and cost-reduction potential, its true enterprise value lies in **systematic quality enhancement** across the software development lifecycle to world-class standards. 
 - In some specific areas (like Jest, Security), we went from novice-level output to world-class output with negligible increase in time and effort. In these areas, we would not have been able to get this world-class output at all without genAI. We will have to estimate +10x productivity improvement in these areas. The biggest improvements we see are in quality and security. It is trivial to demonstrate that we have easily improved overall productivity by a minimum of 2x to 3x.
 - Our experience shows that a *structured* genAI adoption approach can significantly elevate development standards and team capabilities while ensuring predictable, standardised improvements and long-term sustainability. 
 - This wiki-manual presents a strategic framework (and real examples from UDAN project) for using GenAI to enhance every aspect of DevSecOps while maintaining and empowering existing teams.  
