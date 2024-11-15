@@ -5,16 +5,22 @@ Read this article in the context of our [journey in adopting genAI across our pr
 UDAN had a severe shortage of budget(self funded) and manpower. We had one senior engineer and a couple of interns. We were also completely new to Chrome extensions. We had no idea of Chrome Manifest V2/V3 etc. 
 In addition, when we created an 'Enterprise Ready architecture', instead of being limited by the technologies we already knew, we picked the best technologies with long term view. We realised that we did not have adequate skill sets or experience in any of these technologies. Our Senior Engineer knew javascript and general web technologies but had never worked on React or Type Script. Java for backend APIs was the only place where we had an expert but he was part time. 
 
-ALL the below technologies were learnt for this project:
+### ALL the below technologies were learnt for this project:
 1. Typescript
 2. React (and Redux) and Node
 3. Chrome Manifest v2 and v3
 4. Building Extensions
-5. ngnix
+5. NEST
 6. Keycloak
 7. Jest
 8. webpack
-9. Node and NEST ...
+
+### Stuff that we sorta used before but were not experts in
+1. Node
+2. Docker
+3. Winstone
+4. react.i18next
+5. Stripe integration from NEST/Typescript.
 
 As you can imagine, we were quite stressed out learning these technologies AND delivering a working product.
 
