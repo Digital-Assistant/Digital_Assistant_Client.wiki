@@ -14,3 +14,4 @@ I created the bots using the Prompt-Generation Techniques [detailed here](https:
     1. [Finance and Accounting Expert](https://github.com/Digital-Assistant/Digital_Assistant_Client/wiki/Bot-to-help-me-set-up-Finance-and-Accounting-Practice)
     1. [Bot to help with Business Strategy](https://github.com/Digital-Assistant/Digital_Assistant_Client/wiki/Bot-to-help-with-Business-Strategy)
     1. [Bot to help me with Marketing](https://github.com/Digital-Assistant/Digital_Assistant_Client/wiki/Bot-to-help-me-with-Marketing-UDAN)
+    1. [Bot to help me with my Board Duties and Senior mgmt. responsibilities](https://github.com/Digital-Assistant/Digital_Assistant_Client/wiki/Bot-to-help-me-with-Corporate-Law)
