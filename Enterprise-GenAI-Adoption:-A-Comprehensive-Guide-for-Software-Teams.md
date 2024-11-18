@@ -4,7 +4,7 @@
 We have been using genAI extensively since the mid/late 2023 in developing this Digital Assistant.
 In the process we have experimented with genAI (and coding assistants) in trying to improve various aspects our of engineering process. Here is a [brief introduction to genAI powered coding assistants](https://github.com/Digital-Assistant/Digital_Assistant_Client/wiki/Short-overview-of-genAI-Coding-Assistants) and our [comparison of some of the coding assistants](https://github.com/Digital-Assistant/Digital_Assistant_Client/discussions/459)
 
-Here is the ***[detailed documentation of how we achieved 2x-3x productivity gains in our team](https://github.com/Digital-Assistant/Digital_Assistant_Client/wiki/UDAN-Case-Study:-Real%E2%80%90World-GenAI-Implementation-Across-the-Development-Lifecycle)***. We will keep updating this document. Please visit at regular intervals (weekly or fortnightly).
+Here is the ***[detailed documentation of how we achieved 2x-3x productivity gains in our team](https://github.com/Digital-Assistant/Digital_Assistant_Client/wiki/UDAN-Case-Study:-Real%E2%80%90World-GenAI-Implementation-Across-the-Development-Lifecycle)***. We will keep updating this as we get time. Please visit at regular intervals (weekly or fortnightly).
 
 Below is an overview of our process, findings and results. You can use this to adopt genAI in your organisation.
 
