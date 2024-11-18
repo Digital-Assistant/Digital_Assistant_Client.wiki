@@ -10,29 +10,6 @@
 1. [Conclusion](#11-conclusion)
 1. [Additional Resources](#12-additional-resources)
 
-### Here are stats we pulled from Gemini regarding productivity Gains with just improved hygiene
-
-#### +50% Improvement in Productivity
-| Best Practice | Reduction in Bug Density (%) | Increase in Productivity (%) | Notes |
-|---|---|---|---|
-| Unit Tests | 30-70 | 10-20 | Long-term benefit |
-| Documentation | - | 10-20 | Improves maintainability |
-| Inline Comments | - | - | Limited data, Focus on quality documentation |
-| Error Handling | 20-40 | 10-15 | Improves stability |
-| Validations | 15-30 | 5-10 | Cleaner data, less rework |
-
-#### +75% Time savings: 
-Incorporating best practices involves extra effort. Below is an estimate of this extra effort. 
-
-**Given that genAI generates these in minutes allowing the developer to just review them saves upto 75% of developer time for these activities.** 
-
-| Best Practice | Estimated Extra Effort (%) | Notes |
-|---|---|---|
-| Unit Tests | 20-40 | Depends on test coverage and complexity |
-| jsDocs/javaDocs | 5-15 | Can be automated for basic documentation |
-| Inline Comments | 2-5 | Depends on commenting style and frequency |
-| Error Handling | 5-15 | Depends on the complexity of error scenarios |
-| Validations | 5-10 | Depends on the number and complexity of validations |
 
 ## 3. Roadmap for Implementation
 
