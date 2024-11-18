@@ -2,7 +2,7 @@
 
 ## Background
 We have been using genAI extensively since the mid/late 2023 in developing this Digital Assistant.
-In the process we have experimented with genAI (and coding assistants) in trying to improve various aspects our of engineering process.  
+In the process we have experimented with genAI (and coding assistants) in trying to improve various aspects our of engineering process. Here is a [brief introduction to genAI powered coding assistants](https://github.com/Digital-Assistant/Digital_Assistant_Client/wiki/Short-overview-of-genAI-Coding-Assistants) and our [comparison of some of the coding assistants](https://github.com/Digital-Assistant/Digital_Assistant_Client/discussions/459)
 
 Here is the ***[detailed documentation of how we achieved 2x-3x productivity gains in our team](https://github.com/Digital-Assistant/Digital_Assistant_Client/wiki/UDAN-Case-Study:-Real%E2%80%90World-GenAI-Implementation-Across-the-Development-Lifecycle)***. We will keep updating this document. Please visit at regular intervals (weekly or fortnightly).
 
@@ -32,7 +32,7 @@ Evidence shows that systematic GenAI adoption can help teams achieve:
 - Test coverage comparable to dedicated QA teams
 
 
-## Key Quality Improvements
+## Key Quality and Productivity Improvements
 Based on verified industry data: (We actually saw better results in our practice.)
 
 ```
@@ -45,6 +45,11 @@ Team Consistency       | Variance reduced from 40% to 15%
 Configuration Robustness | 70-100% increase
 Security               | +80% (UDAN specific number. % gains were much higher since we started from zero base)
 ```
+
+### Other improvements
+1. Accelerating bug fixes and feature development
+1. Easing integration of new technologies and external products
+1. Streamlining CI/CD processes
 
 ## Maximizing Developer Potential Through Structured GenAI Adoption
 
