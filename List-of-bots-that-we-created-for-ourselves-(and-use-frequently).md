@@ -6,8 +6,9 @@ We created the bots using the Prompt-Generation Techniques [detailed here](https
 1. Technology and Technology Management:
     1. [Software Engineering Productivity Expert](https://github.com/Digital-Assistant/Digital_Assistant_Client/wiki/Prompt:-Software-Engineering-Quantitative-Expert)
     1. [Technical Writer](https://github.com/Digital-Assistant/Digital_Assistant_Client/wiki/Experienced-Technical-Writer)
-    1. [Bot to help with Google Analytics](https://github.com/Digital-Assistant/Digital_Assistant_Client/wiki/Bot-to-help-me-with-Google-Analytics)
-    1. [Bot to help with Node](https://github.com/Digital-Assistant/Digital_Assistant_Client/wiki/Bot-to-help-with-Node-%E2%80%90-a-Node-expert)
+    1. [Google Analytics Expert](https://github.com/Digital-Assistant/Digital_Assistant_Client/wiki/Bot-to-help-me-with-Google-Analytics)
+    1. [Node Expert](https://github.com/Digital-Assistant/Digital_Assistant_Client/wiki/Bot-to-help-with-Node-%E2%80%90-a-Node-expert)
+    1. [Expert in Security and Secure Code](https://github.com/Digital-Assistant/Digital_Assistant_Client/wiki/Secure-Code-Guru-Bot)
 
 
 2. Management Related
