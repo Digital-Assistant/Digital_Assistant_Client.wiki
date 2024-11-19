@@ -88,7 +88,7 @@ Though we have shifted from Javascript to Typescript a few years ago, we are sel
 }
 ```
 
-## Key Improvements and Benefits (which would taken us days if not weeks to read, understand and implement)
+## Key Improvements and Benefits (which would taken us weeks to read, understand, test and implement)
 
 ### 1. Enhanced Module Support
 ```json
