@@ -9,9 +9,10 @@
     1. [Quantitative Note on Realistic Productivity Improvements of Code Hygiene](https://github.com/Digital-Assistant/Digital_Assistant_Client/wiki/Quantitative-Productivity-Benefits-of-%22Code-Hygiene%22-with-genAI)
 1. **Code Improvements:** [Refactoring existing code, Performance optimisations, Optimising speed, memory usage and/or IO](https://github.com/Digital-Assistant/Digital_Assistant_Client/wiki/Double-the-Productivity-of-Large-Developer-Teams-by-Adopting-GenAI:-A-Practical-Guide#5-phase-2-optimizations-and-code-generation-workshop-50-productivity-improvement)
 1. **Code Generation:** Generate new code from scratch. Separating the hype from reality. Better prompting produces better results.
-1. **Framework configuration:** React, node etc but applicable to any frameworks like laravel or Rails, springboot etc. Caching, security, general best practices 
+1. **Framework configuration:** React, node etc but applicable to any framework like Django, Rails, springboot, spring, quarkus etc. Caching, security, general best practices 
     1. [Improve "tsconfig.json" to general best practices and improved security](https://github.com/Digital-Assistant/Digital_Assistant_Client/wiki/Enhancing-Configuration-with-GenAI:-A-Case-Study-in-Optimizing-%22tsconfig.json%22-for-TypeScript)
     1. [Improving our "Jest" config file (jest.config.ts) to a more professional level](https://github.com/Digital-Assistant/Digital_Assistant_Client/wiki/Optimizing-%22Jest%22-Testing-Configuration-with-GenAI:-A-Case-Study-for-Enterprise-Teams)
+    1. [Zero to Hero with Babel config](https://github.com/Digital-Assistant/Digital_Assistant_Client/wiki/genAI-upgrade-of-babel.config)
 1. **Docker files:** We created dockerfiles and used genAI to improve security and implment general best practices
 1. **Security:** 
     1. We used genAI to improve security in the configurations file: ngnix, mariaDB, typescript, elastic, keycloak and so on. i.e. hardening each independent piece of the software solution. (Also hardened all our dockers.)
