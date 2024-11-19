@@ -71,7 +71,13 @@ The configuration leverages production-specific optimizations, minification, and
 ### "No genAI" ==> "no Babel improvement" 
 Our team neither had the skills nor the time to acquire the skills. We would never have been able to improve the babel config without the help of genAI.
 
+### Some prompts used here
+TODO List some of the prompts we used to get to the final result.
+
 ## Conclusion:
 This case study demonstrates how GenAI is democratizing access to expert-level configurations, allowing teams to implement sophisticated build setups without years of prior experience. The UDAN team's success with Babel configuration serves as a concrete example of GenAI's potential to accelerate development and maintain high-quality standards.
 
+#### Disclaimer and Reminder
+1. Getting to the final result is an iterative process. While genAI gives a lot of suggestions, we should introduce the genAI suggestions one-at-a-time to reduce debugging challenges. We can ask genAI to suggest "even further improvements". 
+1. genAI can hallucinate fairly easily while being very persuasive about it being real. While we do not need to read and understand every part of babel documentation, we SHOULD read the documentation of every genAI suggestion that we accept. 
 ---
