@@ -42,7 +42,7 @@ module.exports = {
 - Added sophisticated browser targeting
 
 ## Expertise Gap Bridged:
-According to our [Node Expert](https://github.com/Digital-Assistant/Digital_Assistant_Client/wiki/Bot-to-help-with-Node-%E2%80%90-a-Node-expert), creating such a configuration traditionally requires:
+We had near zero experience with Babel configuration. According to our [Node Expert](https://github.com/Digital-Assistant/Digital_Assistant_Client/wiki/Bot-to-help-with-Node-%E2%80%90-a-Node-expert), creating such a configuration traditionally requires:
 - 5+ years of JavaScript/TypeScript experience
 - Experience with 20-30 Babel configurations
 - Knowledge from studying 50-100 different Babel setups
