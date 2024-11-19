@@ -1,6 +1,6 @@
 
 ### genAI benefit to Junior developers (0-2 year experience):
-1. Junior developers rarely know even the existence of best practices. They also rarely understand the need of best practices or how to implement them. 
+1. Junior developers rarely even know the existence of best practices. They also rarely understand the need of best practices or how to implement them. 
 1. The lack of context is a handicap in asking the right things from genAI. 
 1. Their lack of experience means that they cannot validate genAI output. i.e. they cannot figure out the difference between genuine output and hallucinations. This is a massive handicap as 
     1. They can waste a lot of time trying to get wrong code/config to work. 
