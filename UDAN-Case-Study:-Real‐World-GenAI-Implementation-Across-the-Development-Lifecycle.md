@@ -19,17 +19,15 @@ One of the main objectives in making all this documentation for free is to help 
     1. [Quantitative Note on Realistic Productivity Improvements of Code Hygiene](https://github.com/Digital-Assistant/Digital_Assistant_Client/wiki/Quantitative-Productivity-Benefits-of-%22Code-Hygiene%22-with-genAI)
 1. **Code Improvements:** [Refactoring existing code, Performance optimisations, Optimising speed, memory usage and/or IO](https://github.com/Digital-Assistant/Digital_Assistant_Client/wiki/Double-the-Productivity-of-Large-Developer-Teams-by-Adopting-GenAI:-A-Practical-Guide#5-phase-2-optimizations-and-code-generation-workshop-50-productivity-improvement)
 1. **Code Generation:** Generate new code from scratch. Separating the hype from reality. Better prompting produces better results.
-1. **Framework configuration:** React, node etc but applicable to any framework like Django, Rails, springboot, spring, quarkus etc. Caching, security, general best practices 
+1. **Framework configuration:** Applicable to any framework like NEST, Django, Rails, springboot, quarkus etc.  
     1. [Improve "tsconfig.json" to general best practices and improved security](https://github.com/Digital-Assistant/Digital_Assistant_Client/wiki/Enhancing-Configuration-with-GenAI:-A-Case-Study-in-Optimizing-%22tsconfig.json%22-for-TypeScript)
     1. [Improving our "Jest" config file (jest.config.ts) to a more professional level](https://github.com/Digital-Assistant/Digital_Assistant_Client/wiki/Optimizing-%22Jest%22-Testing-Configuration-with-GenAI:-A-Case-Study-for-Enterprise-Teams)
     1. [Zero to Hero with Babel config](https://github.com/Digital-Assistant/Digital_Assistant_Client/wiki/genAI-upgrade-of-babel.config)
-1. **Docker files:** We created dockerfiles and used genAI to improve security and implment general best practices
 1. **Security:** 
-    1. We used genAI to improve security in the configurations file: ngnix, mariaDB, typescript, elastic, keycloak and so on. i.e. hardening each independent piece of the software solution. (Also hardened all our dockers.)
-        1. [Improve "tsconfig.json" to general best practices and improved security (Repeat of above link)](https://github.com/Digital-Assistant/Digital_Assistant_Client/wiki/Enhancing-Configuration-with-GenAI:-A-Case-Study-in-Optimizing-%22tsconfig.json%22-for-TypeScript)
+    1. We used genAI to harden each independent docker of the software solution: ngnix, mariaDB, elastic, keycloak etc.
+        1. [World-class Production Grade Docker security](https://github.com/Digital-Assistant/Digital_Assistant_Client/wiki/Docker-Compose-Optimization-Using-GenAI:-A-Technical-Case-Study)
         1. [NGINX Configuration Improvements using genAI](https://github.com/Digital-Assistant/Digital_Assistant_Client/wiki/NGINX-Configuration-Improvements-using-genAI)
-    1. We do not know too much about pen-testing and other stuff. We are using genAI to set up a separate security testing stage in our CI/CD pipeline. 
-    1. Our aim is to take help from genAI to implement the full security best practices as described here: https://github.com/OWASP/wstg/tree/master/document 
+    1. Combined with aggressive validations during software development security audits should be a breeze.   
 1. CI/CD: We have a very rudimentary CI/CD process but we already used genAI to improve some of our project (and build) files. We will continue to improve this using genAI to optimise CI/CD.
     1. [Improving webpack](https://github.com/Digital-Assistant/Digital_Assistant_Client/wiki/Using-LLMs-to-improve-Build-Process)
     1. [Needs more documentation](https://github.com/Digital-Assistant/Digital_Assistant_Client/wiki/Double-the-Productivity-of-Large-Developer-Teams-by-Adopting-GenAI:-A-Practical-Guide#6-phase-3-advanced-and-cutting-edge-workshop-unquantified-but-estimated-100-productivity-improvement)
