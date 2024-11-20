@@ -1,5 +1,15 @@
 # UDAN Case Study: Real-World GenAI Implementation Across the Development Lifecycle
 
+### Note:
+We have been using genAI in DevSecOps since mid-late 2023. While we have accumulated significant experience, we started documentation only recently. We have marked placeholders for future case-studies. We are making an effort to accelerate this to help all software teams and especially for the Open Source COmmunity.
+
+## Background
+We have seen significant gains from using genAI in DevSecOps for more than a year (mid-late 2023). We ran quite a few experiments in the process and had a lot of learning. We initially documented a bit to help onboard internal teams and colleagues. Given the significant benefits, we encouraged a few friends (software teams of both startups and established companies and product/software-services [Nanohealth](https://www.nanohealth.in/), [Vantagecircle](https://www.vantagecircle.com/), [CognitivZen](https://cognitivzen.com/)) to adopt this and started helping them get familiar with genAI. During this process, we realised that documenting more details will be useful to all software teams. There have been plenty of learning on how to use genAI in DevSecOps, areas where it shines and areas where it is limited. We hope to document eveything.   
+
+## Purpose
+This guide is a documentation of our journey in evolving the UDAN product to world-class quality and security. We will document our successes (and failures) and hope to give you an accelerated adoption guide to supercharge your productivity. This will benefit every Developer, Senior Developer, Engineering Managers, Product Managers, DevSecOps professional, CIO and CTO. 
+One of the main objectives in making all this documentation for free is to help Open Source Software Communities. Please forward this wiki to any/all Open Source Software Community that you can manage.
+
 1. [We evaluated some popular coding assistants.](https://github.com/Digital-Assistant/Digital_Assistant_Client/discussions/459) There are way too many new tools coming up every month but we do try and make an attempt to evaluate the ones with rapid adoption.
 1. **Code Hygiene:** 
     1. Placeholder for genAI assisted Error Handling (ETA: 19Nov24)
