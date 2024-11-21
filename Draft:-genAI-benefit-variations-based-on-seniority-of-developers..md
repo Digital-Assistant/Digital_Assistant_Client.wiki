@@ -25,6 +25,9 @@ We saw excellent results here too. Senior Developers have the advantage of asses
 1. Train people on how to effectively ask/prompt .
 1. Create standardised prompts 
 
+## What to do with the freed up bandwidth
+[Thoughts on utilising the new bandwidth](https://github.com/Digital-Assistant/Digital_Assistant_Client/wiki/Draft:-How-to-utilise-the-freed%E2%80%90up-bandwidth-of-the-Team)
+
 ## Traits for high productivity
 1. Curiosity on what else can be improved
 1. Willingness and inclination to dig deep to get to root problems instead of surface level fixes.
