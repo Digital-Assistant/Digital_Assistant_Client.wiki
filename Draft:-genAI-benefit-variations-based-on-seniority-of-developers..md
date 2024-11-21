@@ -18,8 +18,7 @@ This is where we saw the most benefits. It is not an exaggeration to say that th
 
 
 ### Senior Developers
-We saw excellent results here too. Senior Developers have the advantage of assessing accuracy and of output. The benefits come down to adaptability and willingness to adapt and adopt. senior Developers will benefit most from formal Prompt Engineering courses <Link to coursera>. Here too, we can anticipate spectacular increase in productivity. Probably 3x-4x. TODO: Detail this out more before publishing.
-
+We saw excellent results here too. Senior Developers have the advantage of assessing accuracy of genAI output. The benefits come down to adaptability and willingness to adapt and adopt. The added advantage of Senior Developers is that they can ask for excellence right out of the gate. A senior developer in python may not be an expert in docker configurations. OR, they may not be experts in optimising docker files or some new python library. The senior developers will have the experience and context to get to world-class output much faster that mid-level developers too. They will benefit most from formal Prompt Engineering courses <Insert Link to coursera>. Here too, we expect spectacular increase in productivity. Probably 3x-4x. TODO: Detail this out more before publishing.
 
 
 ## Mitigation
