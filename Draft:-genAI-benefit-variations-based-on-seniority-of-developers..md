@@ -17,7 +17,8 @@
 This is where we saw the most benefits. It is not an exaggeration to say that the results are spectacular i.e. with the right training, mid-level developers can easily perform at senior developer or even architect levels. Most developers at this level understand need of best Practices and Security. They have a fair understanding of what is good code and how to get there i.e. they know enough to ask the right questions. genAI shines when the user knows the objectives AND how to ask/prompt to achieve these hierarchy of objectives.
 
 
-
+### Senior Developers
+We saw excellent results here too. Senior Developers have the advantage of assessing accuracy and of output. The benefits come down to adaptability and willingness to adapt and adopt. senior Developers will benefit most from formal Prompt Engineering courses <Link to coursera>. Here too, we can anticipate spectacular increase in productivity. Probably 3x-4x. TODO: Detail this out more before publishing.
 
 
 
