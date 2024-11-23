@@ -38,7 +38,11 @@ networks:
 ```
 
 ## Enhanced Configuration
-Please find it in the [Appendix](#Appendix) below.
+The full benefits are listed in the immediate next section. Please find the endhanced configuration in the [Appendix](#Appendix) below. 
+- The point to note is that we went from the original bare-bones configuration to a world-class configuration in less than 8 person hours. 
+- A big chunk of the 8 hours was spent in cross checking the genAI output, reading up on its suggestions, merging and testing the relevant suggestions.
+- The 2nd docker-file improvement for the next service took us only 2 hours. We understood more of docker options and documentation from the time investment of the first docker. AND, of course, our prompts got better.
+- The 3rd docker file took only about 1 hour and our team has gained enough experience with both docker AND genAI in this context to consistently produce high quality docker configurations at the rate of 1 file an hour.
 
 ## Technical Benefits
 
