@@ -9,7 +9,7 @@ The initial implementation of the `generate_aadhar_otp` method lacked comprehens
 ## AI-Driven Transformation
 The development team adopted genAI tool to improve validations. The AI tool identified areas where validations were missing and suggested appropriate validation techniques, such as the VerhoeffValidator for Aadhaar number validation.
 
-The AI-driven recommendations guided the team in implementing enhanced validations for input parameters, including checking for the presence and validity of the Aadhaar number. The tool also suggested improvements to the error handling mechanism, introducing more detailed error messages and standardized error response formats. [File in Appendix here.](#file-after-genai-validations)
+The AI-driven recommendations guided the team in implementing enhanced validations for input parameters, including checking for the presence and validity of the Aadhaar number. The tool also suggested improvements to the error handling mechanism, introducing more detailed error messages and standardized error response formats. [File in Appendix here.](#file-after-genai-assisted-validations)
 
 ## Benefits
 The AI-assisted code transformation brought several benefits to the Aadhaar OTP generation service:
@@ -21,6 +21,8 @@ The AI-assisted code transformation brought several benefits to the Aadhaar OTP 
 - **Better User Experience**: The comprehensive validations and informative error messages provided a better user experience by clearly communicating the nature of the issues and guiding users to resolve them. This led to increased user satisfaction and reduced support queries.
 
 - **Maintainability and Scalability**: The AI-driven code improvements made the codebase more maintainable and scalable. The standardized error handling and logging mechanisms simplified the debugging process and made it easier for developers to understand and modify the code.
+
+- [Full technical details here](#differences-and-improvements)
 
 ## Quantitative Impact
 The AI-assisted code transformation led to measurable improvements in the Aadhaar OTP generation service:
