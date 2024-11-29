@@ -84,7 +84,7 @@ After GenAI:
 - 25% reduction in system incidents
 - 40% improvement in mean time to resolution (MTTR)
 
-## Financial Impact
+## Financial Impact (Representational estimate only)
 
 ### Cost Savings
 ```plaintext
@@ -97,21 +97,6 @@ Operational Savings:
 - Reduced debugging time: $20,000/year
 - Decreased support load: $15,000/year
 - Lower incident management: $25,000/year
-```
-
-### ROI Analysis (Representational estimate only)
-```plaintext
-Investment:
-- GenAI Tool Subscription: $200/month
-- Initial Training: $1,000
-- Implementation Time: $500
-
-First Year Returns:
-- Development Savings: $60,000
-- Operational Savings: $60,000
-Total Return: $120,000
-
-ROI: 5900% (First Year)
 ```
 
 ## Strategic Benefits
@@ -134,6 +119,8 @@ ROI: 5900% (First Year)
 
 ## Conclusion
 The NanoHealth case study demonstrates how GenAI can significantly improve development efficiency while enhancing code quality. The dramatic reduction in implementation time (60%) combined with improved error handling coverage (95%) presents a compelling argument for adopting GenAI in development workflows.
+
+*[You can find a technical deep dive linked here](https://github.com/Digital-Assistant/Digital_Assistant_Client/wiki/Technical-Case-Study:-GenAI%E2%80%90Driven-Error-Handling-Implementation-%E2%80%90-A-Technical-Deep-Dive)*
 
 ## Appendix
 Improved File/method with about 30 mins colaboration with genAI.
