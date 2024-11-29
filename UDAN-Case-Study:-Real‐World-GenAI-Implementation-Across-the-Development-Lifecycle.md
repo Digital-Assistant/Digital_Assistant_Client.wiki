@@ -12,10 +12,11 @@ One of the main objectives in making all this documentation for free is to help 
 
 1. [We evaluated some popular coding assistants.](https://github.com/Digital-Assistant/Digital_Assistant_Client/discussions/459) There are way too many new tools coming up every month but we do try and make an attempt to evaluate the ones with rapid adoption.
 1. **Code Hygiene:** 
-    1. [genAI assisted Error Handling](https://github.com/Digital-Assistant/Digital_Assistant_Client/wiki/Case-Study-and-Deep-Dive-into-genAI-assisted-Error-Handling)
-    1. [genai assisted Validations](https://github.com/Digital-Assistant/Digital_Assistant_Client/wiki/Case-Study:-genAI-assisted-validations)
-    1. [genAI assisted comments and documentation](https://github.com/Digital-Assistant/Digital_Assistant_Client/wiki/Case-Study:-Enhancing-Code-with-comments-and-documentation-using-genAI)
-    1. [genAI assisted Unit Tests](https://github.com/Digital-Assistant/Digital_Assistant_Client/wiki/Accelerate-sprint-productivity-with-genAI-assisted-Unit-Tests)
+    1. [Case Study: genAI assisted Error Handling](https://github.com/Digital-Assistant/Digital_Assistant_Client/wiki/Case-Study-and-Deep-Dive-into-genAI-assisted-Error-Handling)
+    1. [Case Study: genai assisted Validations](https://github.com/Digital-Assistant/Digital_Assistant_Client/wiki/Case-Study:-genAI-assisted-validations)
+    1. [Case Study: genAI assisted comments and documentation](https://github.com/Digital-Assistant/Digital_Assistant_Client/wiki/Case-Study:-Enhancing-Code-with-comments-and-documentation-using-genAI)
+    1. [Case Study: genAI Unit Tests for the above method/file](https://github.com/Digital-Assistant/Digital_Assistant_Client/wiki/Case-Study:-Generating-Unit-Tests-to-get-to--95%25-coverage-in-under-30-mins)
+    1. [Accelerating Sprint Productivity with genAI assisted Unit Tests](https://github.com/Digital-Assistant/Digital_Assistant_Client/wiki/Accelerate-sprint-productivity-with-genAI-assisted-Unit-Tests)
     1. [Quantitative Note on Realistic Productivity Improvements of Code Hygiene](https://github.com/Digital-Assistant/Digital_Assistant_Client/wiki/Quantitative-Productivity-Benefits-of-%22Code-Hygiene%22-with-genAI)
 1. **Code Improvements:** [Refactoring existing code, Performance optimisations, Optimising speed, memory usage and/or IO](https://github.com/Digital-Assistant/Digital_Assistant_Client/wiki/Double-the-Productivity-of-Large-Developer-Teams-by-Adopting-GenAI:-A-Practical-Guide#5-phase-2-optimizations-and-code-generation-workshop-50-productivity-improvement)
 1. **Code Generation:** Generate new code from scratch. Separating the hype from reality. Better prompting produces better results.
