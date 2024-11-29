@@ -35,7 +35,7 @@ Key Observations:
 - Limited debugging capability
 
 ## GenAI-Driven Transformation
-Final file given in the Appendix below.
+Final file given in the [Appendix](#appendix) below.
 
 ### Implementation Timeline
 Total Implementation Time: ~3 hours versus estimated 12 hours via traditional development
