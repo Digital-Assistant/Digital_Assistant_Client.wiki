@@ -12,7 +12,7 @@ One of the main objectives in making all this documentation for free is to help 
 
 1. [We evaluated some popular coding assistants.](https://github.com/Digital-Assistant/Digital_Assistant_Client/discussions/459) There are way too many new tools coming up every month but we do try and make an attempt to evaluate the ones with rapid adoption.
 1. **Code Hygiene:** 
-    1. Placeholder for genAI assisted Error Handling (ETA: 19Nov24)
+    1. [genAI assisted Error Handling](https://github.com/Digital-Assistant/Digital_Assistant_Client/wiki/Case-Study-and-Deep-Dive-into-genAI-assisted-Error-Handling)
     1. [genAI assisted Unit Tests](https://github.com/Digital-Assistant/Digital_Assistant_Client/wiki/Accelerate-sprint-productivity-with-genAI-assisted-Unit-Tests)
     1. Placeholder for genAI assisted Validations (ETA: 20Nov24)
     1. Placeholder for genAI assisted Documentation (ETA: 21Nov24)
