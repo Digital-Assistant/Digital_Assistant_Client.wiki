@@ -15,7 +15,7 @@ The development team decided to add comprehensive error handling for their Aadha
 - High reliability and proper error reporting
 
 ## Initial State
-Original implementation (anonymized):
+Original implementation (anonymized): (Files have been reproduced with the permission of NanoHealth)
 ```ruby
 def generate_aadhar_otp
   encrypted_aadhar = RsaEncryption.oaep_mgf1_padding(params["aadhar"])
