@@ -4,12 +4,12 @@
 By leveraging AI-driven code analysis and recommendations, the development team was able to enhance the security, reliability, and maintainability of the service, leading to improved user experience and reduced operational costs.
 
 ## Initial State
-The initial implementation of the `generate_aadhar_otp` method lacked comprehensive validations for input parameters and response formats. The error handling and logging mechanisms were basic, providing limited information about the nature and cause of errors. The absence of proper validations and detailed error messages made it challenging to diagnose and debug issues, leading to potential security vulnerabilities and a suboptimal user experience. File in [Appendix](#Appendix)
+The initial implementation of the `generate_aadhar_otp` method lacked comprehensive validations for input parameters and response formats. The error handling and logging mechanisms were basic, providing limited information about the nature and cause of errors. The absence of proper validations and detailed error messages made it challenging to diagnose and debug issues, leading to potential security vulnerabilities and a suboptimal user experience. [File in Appendix here.](#file-before-genai-validations)
 
 ## AI-Driven Transformation
 The development team adopted genAI tool to improve validations. The AI tool identified areas where validations were missing and suggested appropriate validation techniques, such as the VerhoeffValidator for Aadhaar number validation.
 
-The AI-driven recommendations guided the team in implementing enhanced validations for input parameters, including checking for the presence and validity of the Aadhaar number. The tool also suggested improvements to the error handling mechanism, introducing more detailed error messages and standardized error response formats.
+The AI-driven recommendations guided the team in implementing enhanced validations for input parameters, including checking for the presence and validity of the Aadhaar number. The tool also suggested improvements to the error handling mechanism, introducing more detailed error messages and standardized error response formats. [File in Appendix here.](#file-after-genai-validations)
 
 ## Benefits
 The AI-assisted code transformation brought several benefits to the Aadhaar OTP generation service:
