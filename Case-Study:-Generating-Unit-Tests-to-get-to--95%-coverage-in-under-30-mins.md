@@ -13,9 +13,13 @@ The generation of the unit tests itself takes under 5 mins. We then need to read
        - The genAI generated tests were manually reviewed for relevance, accuracy, necessity (remove some unnecessary unit-tests), coverage and edge cases.
        - Some unit tests were added manually.
        - Some generated tests were edited by hand.
-   - For this functionality, the developer went from ~ 10% coverage to ~100% coverage un under and hour.
 
+## For this functionality, the developer went from ~10% coverage to ~100% coverage un under an hour.
+The time for manual review will vary with code complexity. Despite this added time for manual review, genAI will nonetheless reduce time/effort for unit-tests from 75%(complex functionality) to 95%(simple functionality).
 
+#### Note: This time estimate assumes that the unit-test libraries and frameworks are installed and working. Installing these is a one-time effort for the project.
+
+### The generated unit-tests are listed below to illustrate the depth and rigour that can be expected. 
 ```ruby
 # @title ABHA Web Services Controller Test Suite
 # @description Comprehensive test suite for AbhaWebServicesController that handles ABHA
