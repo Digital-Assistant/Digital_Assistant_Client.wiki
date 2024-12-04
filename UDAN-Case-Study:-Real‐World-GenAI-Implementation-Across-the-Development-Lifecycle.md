@@ -23,7 +23,7 @@ One of the main objectives in making all this documentation for free is to help 
 1. **Framework configuration:** Applicable to any framework like NEST, Django, Rails, springboot, quarkus etc.  
     1. [Improve "tsconfig.json" to general best practices and improved security](https://github.com/Digital-Assistant/Digital_Assistant_Client/wiki/Enhancing-Configuration-with-GenAI:-A-Case-Study-in-Optimizing-%22tsconfig.json%22-for-TypeScript)
     1. [Improving our "Jest" config file (jest.config.ts) to a more professional level](https://github.com/Digital-Assistant/Digital_Assistant_Client/wiki/Optimizing-%22Jest%22-Testing-Configuration-with-GenAI:-A-Case-Study-for-Enterprise-Teams)
-    1. [Zero to Hero with Babel config](https://github.com/Digital-Assistant/Digital_Assistant_Client/wiki/genAI-upgrade-of-babel.config)
+    1. [Zero to Hero with "Babel" config](https://github.com/Digital-Assistant/Digital_Assistant_Client/wiki/genAI-upgrade-of-babel.config)
 1. **Security:** 
     1. Dockers: We used genAI to harden each docker of our solution: microservices, ngnix, mariaDB, elastic, keycloak etc.
         1. [World-class Production Grade Docker security](https://github.com/Digital-Assistant/Digital_Assistant_Client/wiki/Docker-Compose-Optimization-Using-GenAI:-A-Technical-Case-Study)
