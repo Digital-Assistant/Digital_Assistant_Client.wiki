@@ -29,7 +29,7 @@ One of the main objectives in making all this documentation for free is to help 
     1. Dockers: We used genAI to harden each docker of our solution: microservices, ngnix, mariaDB, elastic, keycloak etc.
         1. [World-class Production Grade Docker security](https://github.com/Digital-Assistant/Digital_Assistant_Client/wiki/Docker-Compose-Optimization-Using-GenAI:-A-Technical-Case-Study)
         1. [NGINX Configuration Improvements using genAI](https://github.com/Digital-Assistant/Digital_Assistant_Client/wiki/NGINX-Configuration-Improvements-using-genAI)
-        1. [List of security documentation in progress](https://github.com/Digital-Assistant/Digital_Assistant_Client/wiki/Pending-security-case)
+        1. [List of security documentation in progress](https://github.com/Digital-Assistant/Digital_Assistant_Client/wiki/Pending-security-documentation)
     1. Combined with aggressive validations and input sanitisations during software development, we are way more confident during security audits.   
 1. CI/CD: We have a very rudimentary CI/CD process but we already used genAI to improve some of our project (and build) files. We will continue to improve this using genAI to optimise CI/CD.
     1. [Improving webpack](https://github.com/Digital-Assistant/Digital_Assistant_Client/wiki/Using-LLMs-to-improve-Build-Process)
