@@ -38,5 +38,6 @@ One of the main objectives in making all this documentation for free is to help 
 1. **Advanced genAI:** [Creating specialised Bots for each aspect - Typescript-expert, Node-expert, React-expert etc.](https://github.com/Digital-Assistant/Digital_Assistant_Client/wiki/Bot%E2%80%90ception:-Creating-AI-Bot-That-Build-Bots)
 1. **Prompting is important:** [Tips on becoming better at prompting](https://github.com/Digital-Assistant/Digital_Assistant_Client/wiki/Some-tips-on-prompting-to-improve-DevSecOps)
 1. **More to come:** [Placeholder for future DevSecOps improvement with LLMs/genAI](https://github.com/Digital-Assistant/Digital_Assistant_Client/wiki/Placeholder-for-list-of-stuff-to-do-with-LLMs)
+1. **Here is how this will help software teams:** [Value to Enterprise and Comprehensive Guide](https://github.com/Digital-Assistant/Digital_Assistant_Client/wiki/Enterprise-GenAI-Adoption:-A-Comprehensive-Guide-for-Software-Teams)
 
 [Workshop - Documentation, Unit Tests, Error Handling, Validations](https://github.com/Digital-Assistant/Digital_Assistant_Client/wiki/Double-the-Productivity-of-Large-Developer-Teams-by-Adopting-GenAI:-A-Practical-Guide#4-phase-1-best-practices-workshop-65-productivity-improvement)
