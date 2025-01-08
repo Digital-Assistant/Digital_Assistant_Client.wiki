@@ -7,7 +7,7 @@ Our project too had a similar situation. We had a webpack file written a few yea
 Given the time and effort required to learn webpack in depth, experiment with it and finally evolve a world class configuration, we kept putting it off for months. Even with our enthusiastic adopotion of genAI (LLMs like chatGPT and Claude Sonnet) for generic software development hygiene, there as always the tension of pausing new features to work on improving the build file. 
 
 ### The experiment:
-When we heard of Agentic AI and openDevin, we decided to experiment with it to see if that can speed up the process. 
+When we heard of Agentic AI and ~openDevin~ [OpenHands](https://github.com/All-Hands-AI/OpenHands) (openDevin changed their name to OpenHands), we decided to experiment with it to see if that can speed up the process. 
 These experiments are documented here:
 1. Using openDevin to build a Typescript (ts) config file for webpack - https://github.com/Digital-Assistant/Digital_Assistant_Client/wiki/Experiment:-Improving-webpack-Configuration-with-openDevin-and-Sonnet-3.5-200k 
 1. Using openDevin to build a Javascript (js) config file for webpack - https://github.com/Digital-Assistant/Digital_Assistant_Client/wiki/Webpack-Configuration-Refactoring:-Testing-with-a-simple,-unsophisticated-prompt 
