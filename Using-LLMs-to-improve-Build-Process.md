@@ -10,12 +10,12 @@ Given the time and effort required to learn webpack in depth, experiment with it
 When we heard of Agentic AI and openDevin, we decided to experiment with it to see if that can speed up the process. 
 These experiments are documented here:
 1. Using openDevin to build a Typescript (ts) config file for webpack - https://github.com/Digital-Assistant/Digital_Assistant_Client/wiki/Experiment:-Improving-webpack-Configuration-with-openDevin-and-Sonnet-3.5-200k 
-2. Using openDevin to build a Javascript (js) config file for webpack - https://github.com/Digital-Assistant/Digital_Assistant_Client/wiki/Webpack-Configuration-Refactoring:-Testing-with-a-simple,-unsophisticated-prompt 
+1. Using openDevin to build a Javascript (js) config file for webpack - https://github.com/Digital-Assistant/Digital_Assistant_Client/wiki/Webpack-Configuration-Refactoring:-Testing-with-a-simple,-unsophisticated-prompt 
 
 
 ### Some of the key findings:
 1. openDevin is quite magical for an early stage Agentic framework. 
-2. openDevin is not 100% effective standalone. 
-2.a I started with openDevin to generate the first cut of the config file. I then used Sourcegraph Cody (with sonnet 3.5) and Claude 3 Opus (subscription) to fix some minor issues and some more optimisations.
-3. Claude 3 Opus is noticeably superior to Sonnet 3.5 in complex scenarios. Opus correctly suggested that I use ts-node in my package.json to run my webpack.config.ts file while sonnet 3.5 kept asking me to rename the config files to webpack.config.mts or some other wrong alternatives.  
-4. On the whole, it is astonishing that without even the basic knowledge of typescrip, javascript, react or webpack, these tools helped me accomplish this task at a world class level.
+1. openDevin is not 100% effective standalone. 
+    1. I started with openDevin to generate the first cut of the config file. I then used Sourcegraph Cody (with sonnet 3.5) and Claude 3 Opus (subscription) to fix some minor issues and some more optimisations.
+1. Claude 3 Opus is noticeably superior to Sonnet 3.5 in complex scenarios. Opus correctly suggested that I use ts-node in my package.json to run my webpack.config.ts file while sonnet 3.5 kept asking me to rename the config files to webpack.config.mts or some other wrong alternatives.  
+1. On the whole, it is astonishing that without even the basic knowledge of typescrip, javascript, react or webpack, these tools helped me accomplish this task at a world class level.
