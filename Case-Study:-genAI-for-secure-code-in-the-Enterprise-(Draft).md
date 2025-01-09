@@ -1,0 +1,31 @@
+## genAI can help with Security in 3 distinct and important areas.
+1. Secure Code - validations and input sanitisation (in addition to error handling and unit testing). Suggesting security focused libraries. 
+1. Enabling and hardening of built-in security features of frameworks. (TBD)
+1. Hardening infrastructure configuration files like docker. ngnix etc. [docker](https://github.com/Digital-Assistant/Digital_Assistant_Client/wiki/Docker-Compose-Optimization-Using-GenAI:-A-Technical-Case-Study) and [ngnix](https://github.com/Digital-Assistant/Digital_Assistant_Client/wiki/NGINX-Configuration-Improvements-using-genAI)
+    1. genAi can also help configure WAF (Web Application Firewalls).
+
+### For this section, we will focus on incorporating security best practices right during coding i.e. 'shift left' for security.
+
+## Introduction
+In today's enterprise software development landscape, integrating security practices into the development lifecycle is not only crucial but also challenging. Development teams often struggle to effectively incorporate security measures into their processes due to various factors such as the seniority of developers, their level of experience, awareness of best practices, and the difficulty in keeping up with the latest vulnerabilities. Security is also compromised to prioritise velocity of development and regular business pressures. This article delves into how genAi helps us overcome these challenges to a large extent.
+
+## Traditional Challenges of Integrating Security into Enterprise Software Development
+
+### Challenge 1: Varying Seniority Levels and Experience
+Enterprise development teams often consist of developers with varying levels of seniority and experience. Junior developers may lack the necessary security knowledge and expertise, while senior developers may be more focused on delivering features and meeting deadlines. This disparity in seniority and experience can lead to inconsistencies in the application of security practices.
+
+### Challenge 2: Limited Awareness of Security Best Practices
+Many developers, regardless of their seniority, may have limited awareness of security best practices. They may not be familiar with secure coding techniques, common vulnerabilities, or the latest security standards and frameworks.
+
+### Challenge 3: Difficulty in Keeping Up with Latest Vulnerabilities
+The constantly evolving nature of the cybersecurity landscape makes it challenging for developers to stay informed about the latest vulnerabilities and security risks. With new threats emerging regularly, developers may struggle to keep their knowledge up to date and apply appropriate mitigation techniques.
+
+### Challenge 4: Balancing Security and Development Priorities
+In the face of tight deadlines and pressure to deliver features quickly, developers may find it challenging to prioritize security considerations. The balance between meeting development goals and ensuring robust security can be difficult to achieve.
+
+Incorporating genAI overcomes most of these challenges at a fraction of traditional practices. Asking genAI to incorporate security best practices.
+
+Examples:
+1. [Adding validations to the running example of aadhar "geneerate OTP" method](https://github.com/Digital-Assistant/Digital_Assistant_Client/wiki/Effortless-Security-Enhancement:-GenAI's-Impact-on-Input-Validation-and-Sanitization)
+1. TBD 
+    1. Secure serialisation and deserialisation of objects
