@@ -1,3 +1,5 @@
+## This is a pretty old article which needs to be updated. Leavig it here as this has some content which needs to be moved elsewhere during this rewrite process.
+
 ## Index
 1. [Roadmap for Implementation](#3-roadmap-for-implementation)
 1. [Phase 1: Best Practices Workshop](#4-phase-1-best-practices-workshop-65-productivity-improvement)
