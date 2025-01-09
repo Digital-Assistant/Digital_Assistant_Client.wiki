@@ -84,7 +84,7 @@ However, with the assistance of GenAI, the process of implementing input validat
 
 ## Misc. points and Observations 
 
-1. The effort to bring in world class security is minimal. The developer initially asked genAi to point out all possible security vulnerabilities and then asked it to generate relevant code to mitigate the risks. () This conversation/process was completed in less than 20 mins with the help of genAI. The developer did not have to become an expert at regex to implement this. 
+1. The effort to bring in world class security is minimal. The developer initially asked genAi to point out all possible security vulnerabilities and then asked it to generate relevant code to mitigate the risks. This is a variation of the [generated knowledge prompt technique](https://www.promptingguide.ai/techniques/knowledge). This conversation/process was completed in less than 20 mins with the help of genAI. The developer did not have to become an expert at regex to implement this. 
 1. genAI also generated additional unit-tests for this new functionality which were duly used for testing.
 1. It is vital for developers to read up any new concepts revealed/suggested by genAI. This fosters rapid growth of developer.
 1. It is vital for developers to double check the generated code and unit-tests. genAI can hallucinate.
