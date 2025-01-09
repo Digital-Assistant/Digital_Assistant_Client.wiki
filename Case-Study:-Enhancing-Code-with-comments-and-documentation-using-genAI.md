@@ -58,43 +58,46 @@ The above was achieved with less than 20 mins of genAI collaboration. We achieve
 [Can be found here](https://github.com/Digital-Assistant/Digital_Assistant_Client/wiki/Case-Study:-genAI-assisted-validations#file-after-genai-assisted-validations)
 ### The 'After genAI documentation' file is below. 
 ```ruby
-# Generates OTP for Aadhaar verification process
+    # Generates OTP for Aadhaar verification process
     # @param [String] aadhar The 12-digit Aadhaar number
     # @return [Hash] Response containing status and relevant messages
     def generate_aadhar_otp
       begin
         # Initial validation for Aadhaar presence
-        unless params["aadhar"].present?
+        sanitized_aadhaar = Sanitize.fragment(params["aadhar"].to_s)
+                             .gsub(/[^0-9]/, '')
+                             .strip
+
+        # Initial presence check
+        unless sanitized_aadhaar.present?
           return @response = { 
             status: "error", 
             message: "Aadhaar number is required"
           }
         end
+
+        # Length and format validation
+        unless sanitized_aadhaar.length == AADHAAR_LENGTH && 
+              sanitized_aadhaar.match?(AADHAAR_REGEX)
+          return @response = {
+            status: "error",
+            message: "Invalid Aadhaar format. Please provide a valid 12-digit Aadhaar number."
+          }
+        end
         
         # Validate Aadhaar number format using Verhoeff algorithm
-        unless VerhoeffValidator.validate_aadhaar(params["aadhar"])
+        unless VerhoeffValidator.validate_aadhaar(sanitized_aadhaar)
           return @response = { 
             status: "error", 
             message: "Invalid Aadhaar number. Please provide a valid 12-digit Aadhaar number."
           }
         end
 
-        # Get authentication token for ABHA service
-        auth_token = AbhaWebService.authenticate_abha
-        
-        # Ensure auth token is valid
-        if auth_token.nil? || auth_token.empty?
-          return @response = { 
-            status: "error", 
-            message: "Authentication failed - invalid token" 
-          }
-        end
-
         # Encrypt Aadhaar number using RSA OAEP padding
-        encrypted_aadhar = RsaEncryption.oaep_mgf1_padding(params["aadhar"])
+        encrypted_aadhar = RsaEncryption.oaep_mgf1_padding(sanitized_aadhaar)
         
         # Call ABHA service to generate OTP
-        otp_response = AbhaWebService.generate_aadhar_otp(encrypted_aadhar, auth_token)
+        otp_response = AbhaWebService.generate_aadhar_otp(encrypted_aadhar)
         
         # Validate response structure
         unless otp_response.is_a?(Hash) && otp_response[:resp_status].present?
