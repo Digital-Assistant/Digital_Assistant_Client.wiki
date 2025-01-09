@@ -40,5 +40,15 @@ One of the main objectives in making all this documentation for free is to help 
 1. **Prompting is important:** [Tips on becoming better at prompting](https://github.com/Digital-Assistant/Digital_Assistant_Client/wiki/Some-tips-on-prompting-to-improve-DevSecOps)
 1. **More to come:** [Placeholder for future DevSecOps improvement with LLMs/genAI](https://github.com/Digital-Assistant/Digital_Assistant_Client/wiki/Placeholder-for-list-of-stuff-to-do-with-LLMs)
 
+## Additional Resources
+
+- [GitHub Copilot Documentation](https://docs.github.com/en/copilot)
+- https://www.coursera.org/learn/prompt-engineering
+- https://www.coursera.org/specializations/generative-ai-automation
+- https://www.coursera.org/specializations/prompt-engineering
+- [chatGPT for coding Subreddit](https://www.reddit.com/r/ChatGPTCoding/)
+- https://sourcegraph.com/docs/tutorials#cody
+- https://codeium.com/chat
+- [Prompt Engineering Guide](https://www.promptingguide.ai/)
 
 [Workshop - Documentation, Unit Tests, Error Handling, Validations](https://github.com/Digital-Assistant/Digital_Assistant_Client/wiki/Double-the-Productivity-of-Large-Developer-Teams-by-Adopting-GenAI:-A-Practical-Guide#4-phase-1-best-practices-workshop-65-productivity-improvement)
