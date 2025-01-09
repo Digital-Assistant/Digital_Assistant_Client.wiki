@@ -14,7 +14,7 @@ One of the main objectives in making all this documentation for free is to help 
 1. **Code Hygiene:** 
     1. [Case Study: genAI assisted Error Handling](https://github.com/Digital-Assistant/Digital_Assistant_Client/wiki/Case-Study-and-Deep-Dive-into-genAI-assisted-Error-Handling)
     1. [Case Study: genai assisted Validations](https://github.com/Digital-Assistant/Digital_Assistant_Client/wiki/Case-Study:-genAI-assisted-validations)
-    1. [(In progress)Security focus during coding](https://github.com/Digital-Assistant/Digital_Assistant_Client/wiki/Case-Study:-genAI-for-secure-code-(Draft))
+    1. [Security focus during coding](https://github.com/Digital-Assistant/Digital_Assistant_Client/wiki/genAI-for-secure-code-in-the-Enterprise)
     1. [Case Study: genAI assisted comments and documentation](https://github.com/Digital-Assistant/Digital_Assistant_Client/wiki/Case-Study:-Enhancing-Code-with-comments-and-documentation-using-genAI)
     1. [Case Study: genAI Unit Tests for the above method/file](https://github.com/Digital-Assistant/Digital_Assistant_Client/wiki/Case-Study:-Generating-Unit-Tests-to-get-to--95%25-coverage-in-under-30-mins)
     1. [Accelerating Sprint Productivity with genAI assisted Unit Tests](https://github.com/Digital-Assistant/Digital_Assistant_Client/wiki/Accelerate-sprint-productivity-with-genAI-assisted-Unit-Tests)
