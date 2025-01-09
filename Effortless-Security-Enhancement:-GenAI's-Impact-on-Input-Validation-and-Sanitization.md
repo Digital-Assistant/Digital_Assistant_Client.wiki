@@ -82,19 +82,13 @@ Adding input validation and sanitization logic manually can be time-consuming, e
 
 However, with the assistance of GenAI, the process of implementing input validation and sanitization becomes much more efficient. GenAI can automatically generate the necessary code snippets based on the specific requirements, saving developers significant time and effort. It encapsulates best practices and provides a solid foundation for secure input handling.
 
-## Reasons for Missing Input Validation and Sanitization
+## Misc. points and Observations 
 
-There are several reasons why developers might miss implementing input validation and sanitization:
-
-1. **Lack of Security Awareness**: Developers who are not well-versed in security principles may overlook the importance of input validation and sanitization. They may focus more on functionality and neglect the security aspects of the code.
-
-2. **Time Constraints**: In fast-paced development environments, developers often face tight deadlines. They may prioritize feature implementation over security considerations, leading to the omission of input validation and sanitization.
-
-3. **Complexity and Edge Cases**: Handling all possible input scenarios and edge cases can be complex and time-consuming. Developers may not have the expertise or resources to cover every potential vulnerability, resulting in incomplete or missing validations.
-
-4. **Inadequate Testing**: If the testing process does not include comprehensive security testing, vulnerabilities related to input validation and sanitization may go undetected. Inadequate testing can lead to the deployment of insecure code.
-
-5. **Lack of Code Review**: Without proper code review processes in place, security flaws, including missing input validation and sanitization, may slip through unnoticed. Code reviews are crucial for catching and rectifying security issues before they reach production.
+1. The effort to bring in world class security is minimal. The developer initially asked genAi to point out all possible security vulnerabilities and then asked it to generate relevant code to mitigate the risks. () This conversation/process was completed in less than 20 mins with the help of genAI. The developer did not have to become an expert at regex to implement this. 
+1. genAI also generated additional unit-tests for this new functionality which were duly used for testing.
+1. It is vital for developers to read up any new concepts revealed/suggested by genAI. This fosters rapid growth of developer.
+1. It is vital for developers to double check the generated code and unit-tests. genAI can hallucinate.
+1. Overall genAI also plays the role of a mentor in suggesting/teaching best practices.
 
 ## Conclusion
 
@@ -102,3 +96,5 @@ Input validation and sanitization are essential components of secure software de
 
 GenAI emerges as a powerful tool to streamline the process of incorporating input validation and sanitization. By automatically generating code snippets based on best practices, GenAI democratises world class security bringing it into the ambit of every software developers irrespective of security training. All we need to do is ask (the genAI).
 
+## Some of the prompts used in this process
+TBD - This needs to be updated
