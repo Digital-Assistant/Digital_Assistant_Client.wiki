@@ -26,6 +26,6 @@ In the face of tight deadlines and pressure to deliver features quickly, develop
 Incorporating genAI overcomes most of these challenges at a fraction of traditional practices. Asking genAI to incorporate security best practices.
 
 Examples:
-1. [Adding validations to the running example of aadhar "generate OTP" method](https://github.com/Digital-Assistant/Digital_Assistant_Client/wiki/Effortless-Security-Enhancement:-GenAI's-Impact-on-Input-Validation-and-Sanitization)
+1. [Security hardening of the running example of aadhar "generate OTP" method](https://github.com/Digital-Assistant/Digital_Assistant_Client/wiki/Effortless-Security-Enhancement:-GenAI's-Impact-on-Input-Validation-and-Sanitization)
 1. TBD - Given the importance of security AND the magical benefits of genAI, we will add more real-world examples as and when we get time to document them.
     1. TBD - Secure serialisation and deserialisation of objects
