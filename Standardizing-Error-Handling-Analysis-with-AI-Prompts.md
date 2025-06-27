@@ -136,56 +136,51 @@ The logger is assumed to be available and integrated. Recommendations should emp
 Limit your analysis strictly to error handling and logging practices—do not suggest changes related to input validation, security, performance, testing, or documentation. Your response should contain actionable, architecture-aligned recommendations that improve fault tolerance, classification, traceability, and long-term maintainability.
 
 \--- CODE \---
-``
 
-`
-
-import React, { useState, useEffect } from 'react';  
+import React, { useState, useEffect } from 'react';
 // Assume 'logger' is imported and available, e.g., from './logger';
 
-interface User {  
-  id: number;  
-  name: string;  
+interface User {
+  id: number;
+  name: string; 
   email: string;  
 }
 
-const UserProfile \= ({ userId }: { userId: number }) \=\> {  
-  const \[user, setUser\] \= useState\<User | null\>(null);  
+const UserProfile \= ({ userId }: { userId: number }) \=\> {
+  const \[user, setUser\] \= useState\<User | null\>(null); 
   const \[error, setError\] \= useState\<string | null\>(null);
 
-  useEffect(() \=\> {  
-    const fetchUser \= async () \=\> {  
-      try {  
-        const response \= await fetch(\`https://api.example.com/users/${userId}\`);  
-        const data: User \= await response.json();  
-        setUser(data);  
-      } catch (err) {  
-        setError('Failed to fetch data');  
-      }  
+  useEffect(() \=\> {
+    const fetchUser \= async () \=\> {
+      try {
+        const response \= await fetch(\`https://api.example.com/users/${userId}\`);
+        const data: User \= await response.json();
+        setUser(data);
+      } catch (err) {
+        setError('Failed to fetch data');
+      }
     };
 
-    fetchUser();  
+    fetchUser();
   }, \[userId\]);
 
-  if (error) {  
-    return \<div\>Error: {error}\</div\>;  
+  if (error) {
+    return \<div\>Error: {error}\</div\>;
   }
 
-  if (\!user) {  
-    return \<div\>Loading...\</div\>; // Note: This is a UI concern, the AI should ignore it.  
+  if (\!user) {
+    return \<div\>Loading...\</div\>; // Note: This is a UI concern, the AI should ignore it.
   }
 
-  return (  
-    \<div\>  
-      \<h1\>{user.name}\</h1\>  
-      \<p\>{user.email}\</p\>  
-    \</div\>  
-  );  
+  return (
+    \<div\>
+      \<h1\>{user.name}\</h1\>
+      \<p\>{user.email}\</p\>
+    \</div\>
+  );
 };
 
-export default UserProfile;  
-   
-`
+export default UserProfile;
 
 #### **Step 3: Example AI Analysis Output**
 
