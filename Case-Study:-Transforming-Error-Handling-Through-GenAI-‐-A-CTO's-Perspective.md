@@ -120,6 +120,30 @@ Operational Savings:
 ## Conclusion
 The NanoHealth case study demonstrates how GenAI can significantly improve development efficiency while enhancing code quality. The dramatic reduction in implementation time (60%) combined with improved error handling coverage (95%) presents a compelling argument for adopting GenAI in development workflows.
 
+## Prompt that can be used for error handling.(Created for Typescript & React)
+
+    Assume the role of a seasoned software architect with deep expertise in TypeScript and React. Your objective is to critically analyze the provided code file with a focused lens on error handling and logging integration.
+    Specifically, assess the following:
+    Whether all edge cases and failure modes are properly anticipated
+    
+    
+    If error codes and messages are meaningful, consistent, and correctly applied
+    
+    
+    Whether exceptions are being handled with clear propagation paths and do not result in silent failures
+    
+    
+    If structured and consistent error-handling patterns (e.g., try/catch, fallback flows, centralized error boundaries) are followed
+    
+    
+    Whether all error scenarios and exceptions are logged using the already implemented logger functionality, ensuring uniformity and observability across the application
+    
+    
+    The logger is assumed to be available and integrated. Recommendations should emphasize making full use of this logger, including appropriate log levels, contextual metadata, and structured output formats.
+    Limit your analysis strictly to error handling and logging practices—do not suggest changes related to input validation, security, performance, testing, or documentation. Your response should contain actionable, architecture-aligned recommendations that improve fault tolerance, classification, traceability, and long-term maintainability.
+
+This can be used for any language but just you need to change the Language in the above prompt.
+
 *[You can find a technical deep dive linked here](https://github.com/Digital-Assistant/Digital_Assistant_Client/wiki/Technical-Case-Study:-GenAI%E2%80%90Driven-Error-Handling-Implementation-%E2%80%90-A-Technical-Deep-Dive)*
 
 ## Appendix
