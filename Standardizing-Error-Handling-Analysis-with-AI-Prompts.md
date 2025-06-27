@@ -1,5 +1,3 @@
-## **Wiki: Standardizing Error Handling Analysis with AI Prompts**
-
 ### **1\. Overview**
 
 **Purpose:** This document outlines the development process and the final standardized prompt used by our teams to analyze and improve error handling in our codebase.
