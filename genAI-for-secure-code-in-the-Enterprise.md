@@ -23,6 +23,19 @@ The constantly evolving nature of the cybersecurity landscape makes it challengi
 ### Challenge 4: Balancing Security and Development Priorities
 In the face of tight deadlines and pressure to deliver features quickly, developers may find it challenging to prioritize security considerations. The balance between meeting development goals and ensuring robust security can be difficult to achieve.
 
+Prompt that can be used for Validation
+
+```
+Assume the role of a senior software architect specializing in Node.js and JavaScript. Analyze the provided code, which has already been refined for error handling, input validation, sanitization, type strictness, and security enhancements. Your sole task is to improve its documentation and inline comments without modifying any functionality.
+
+Ensure that every function, parameter, return value, and complex logic is well-documented using clear and structured comments. Add inline comments for all conditions, including edge cases, error-handling logic, security measures, and validation checks, ensuring that every decision point is explicitly explained. Maintain consistency in documentation format, adhering to best practices such as JSDoc-style comments where applicable.
+
+Strictly avoid altering existing logic, optimizing performance, or making security-related modifications. Focus only on enhancing clarity through documentation.
+
+Provide a detailed report summarizing the added documentation and inline comments. At the end of the analysis, present the fully documented code with all inline comments incorporated in a structured final output, ensuring completeness and ease of understanding.
+
+```
+
 Incorporating genAI overcomes most of these challenges at a fraction of traditional practices. Asking genAI to incorporate security best practices.
 
 Examples:
