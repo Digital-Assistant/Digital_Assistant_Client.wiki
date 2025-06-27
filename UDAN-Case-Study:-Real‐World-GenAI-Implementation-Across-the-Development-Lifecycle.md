@@ -12,6 +12,7 @@ One of the main objectives in making all this documentation for free is to help 
 
 1. [We evaluated some popular coding assistants.](https://github.com/Digital-Assistant/Digital_Assistant_Client/discussions/459) There are way too many new tools coming up every month but we do try and make an attempt to evaluate the ones with rapid adoption.
 1. **Bullet-Proof Code:** 
+    1. [How to build Prompts for repeated use for yourself and your team](https://github.com/Digital-Assistant/Digital_Assistant_Client/wiki/Building-Prompts-for-Repeated-Use)
     1. [Case Study: genAI assisted Error Handling](https://github.com/Digital-Assistant/Digital_Assistant_Client/wiki/Case-Study-and-Deep-Dive-into-genAI-assisted-Error-Handling)
     1. [Case Study: genai assisted Validations](https://github.com/Digital-Assistant/Digital_Assistant_Client/wiki/Case-Study:-genAI-assisted-validations)
     1. [Security focus during coding](https://github.com/Digital-Assistant/Digital_Assistant_Client/wiki/genAI-for-secure-code-in-the-Enterprise)
