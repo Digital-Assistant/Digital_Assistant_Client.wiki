@@ -122,7 +122,7 @@ Let's walk through a real-world example to see the prompt in action.
 
 Here is the full input, combining our standard prompt with a sample React component that fetches user data.
 
-     Assume the role of a seasoned software architect with deep expertise in TypeScript and React. Your objective is to critically analyze the provided code file with a focused lens on error handling and logging integration.
+Assume the role of a seasoned software architect with deep expertise in TypeScript and React. Your objective is to critically analyze the provided code file with a focused lens on error handling and logging integration.
 
 Specifically, assess the following:  
 \*   Whether all edge cases and failure modes are properly anticipated.  
@@ -136,6 +136,8 @@ The logger is assumed to be available and integrated. Recommendations should emp
 Limit your analysis strictly to error handling and logging practices—do not suggest changes related to input validation, security, performance, testing, or documentation. Your response should contain actionable, architecture-aligned recommendations that improve fault tolerance, classification, traceability, and long-term maintainability.
 
 \--- CODE \---
+
+`
 
 import React, { useState, useEffect } from 'react';  
 // Assume 'logger' is imported and available, e.g., from './logger';
@@ -182,6 +184,7 @@ const UserProfile \= ({ userId }: { userId: number }) \=\> {
 
 export default UserProfile;  
    
+`
 
 #### **Step 3: Example AI Analysis Output**
 
