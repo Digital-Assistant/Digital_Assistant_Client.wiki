@@ -89,7 +89,7 @@ Provide a detailed report outlining the identified issues and suggested improvem
 
 After extensive iteration, we arrived at the following standard prompt. It combines a clear persona, specific technical expertise, a checklist of requirements, contextual assumptions, and strict negative constraints.
 
-     Assume the role of a seasoned software architect with deep expertise in TypeScript and React. Your objective is to critically analyze the provided code file with a focused lens on error handling and logging integration.
+Assume the role of a seasoned software architect with deep expertise in TypeScript and React. Your objective is to critically analyze the provided code file with a focused lens on error handling and logging integration.
 
 Specifically, assess the following:  
 \*   Whether all edge cases and failure modes are properly anticipated.  
@@ -136,6 +136,7 @@ The logger is assumed to be available and integrated. Recommendations should emp
 Limit your analysis strictly to error handling and logging practices—do not suggest changes related to input validation, security, performance, testing, or documentation. Your response should contain actionable, architecture-aligned recommendations that improve fault tolerance, classification, traceability, and long-term maintainability.
 
 \--- CODE \---
+``
 
 `
 
@@ -228,7 +229,7 @@ The component has basic error handling but misses several critical edge cases an
 ### **Refactored Code with Recommendations Applied**
 
 Here is a revised version of the component incorporating all the error handling and logging improvements:
-
+`
      import React, { useState, useEffect } from 'react';  
 // import logger from './logger';
 
@@ -271,7 +272,7 @@ const UserProfile \= ({ userId }: { userId: number }) \=\> {
     // Cleanup function to abort the fetch on unmount  
     return () \=\> {  
       abortController.abort();  
-    };  
+    };
   }, \[userId\]);
 
   if (error) {  
@@ -291,7 +292,8 @@ const UserProfile \= ({ userId }: { userId: number }) \=\> {
 };
 
 export default UserProfile;  
-   
+
+` 
 
 #### **Step 4: Analysis of the Result**
 
