@@ -44,6 +44,21 @@ The AI-driven code transformation streamlined the development and operations pro
 ## Conclusion
 The integration of AI-assisted tools into the development workflow of the Aadhaar OTP generation service demonstrated the immense potential of AI-driven code transformation. By leveraging AI recommendations and automated code analysis, the development team was able to enhance the security, reliability, and maintainability of the service, resulting in improved user experience, reduced operational costs, and increased productivity.
 
+## Prompt that can be used for Validation
+
+```
+Assume the role of a seasoned software architect specializing in React+Typescript. Analyze the provided file with an exclusive focus on input validation, sanitization, and type checking.
+
+Ensure that all user inputs and external data sources undergo proper validation, type checking, and sanitization to prevent malformed or incorrect data from entering the system. Identify missing or inadequate validation rules, improper sanitization techniques, and potential risks related to data integrity. Verify that type validation is consistently enforced to prevent unintended behaviors caused by incorrect data types.
+
+Review how validation, type checking, and sanitization errors are integrated into the existing error-handling framework. Ensure that all related errors are properly classified, propagated, and logged in a structured manner.
+
+Limit your analysis strictly to validation, input sanitization, type checking, and their integration with error handling. Do not provide recommendations related to security hardening, performance optimization, or documentation.
+
+Provide a detailed report outlining the identified issues and suggested improvements. At the end of the analysis, combine all recommended changes into a single, structured final output, presenting the updated code or modifications in a clear, easy-to-implement format. 
+
+```
+
 ## Appendix
 ### Differences and Improvements
 
