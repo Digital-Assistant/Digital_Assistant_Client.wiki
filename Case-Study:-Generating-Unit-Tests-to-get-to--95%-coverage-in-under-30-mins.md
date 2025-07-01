@@ -14,6 +14,23 @@ The generation of the unit tests itself takes under 5 mins. We then need to read
        - Some unit tests were added manually.
        - Some generated tests were edited by hand.
 
+
+## Prompt that can be used for Documentation & Comments
+
+```
+Assume the role of a senior software architect specializing in Node.js and JavaScript testing. Analyze the provided code, which has been refined for error handling, input validation, sanitization, type strictness, security enhancements, and documentation. Your task is to design a robust suite of unit tests that thoroughly validate its functionality.
+
+Leverage the existing documentation and inline comments to ensure that all logic branches, conditions, and edge cases are covered. Write unit tests that verify expected behaviors, handle erroneous inputs, and validate security-related checks. Ensure that all errors in the unit tests themselves are handled properly to avoid misleading results.
+
+Additionally, document the unit tests thoroughly. Provide clear function descriptions, expected inputs/outputs, and inline comments explaining the purpose of each test case. Maintain consistency in formatting and structure, ensuring the tests are easy to understand and maintain.
+
+Do not suggest any setup for the testing framework; assume the testing environment is already configured. Strictly focus on writing well-documented and structured unit tests with proper error handling.
+
+Provide a detailed report outlining the test coverage, identified gaps (if any), and scenarios included. At the end of the analysis, present the complete set of unit tests with inline comments and documentation in a structured final output, ensuring clarity and ease of implementation.
+
+```
+
+
 ## For this functionality, the developer went from ~10% coverage to ~100% coverage in under an hour.
 The time for manual review will vary with code complexity. Despite this added time for manual review, genAI will nonetheless reduce time/effort for unit-tests from 75%(complex functionality) to 95%(simple functionality).
 
