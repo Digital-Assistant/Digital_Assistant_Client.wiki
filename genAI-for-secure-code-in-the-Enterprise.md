@@ -26,7 +26,7 @@ In the face of tight deadlines and pressure to deliver features quickly, develop
 
 Incorporating genAI overcomes most of these challenges at a fraction of traditional practices. Asking genAI to incorporate security best practices.
 
-## Prompt that can be used for improving security
+## Prompt that can be used for Security
 
 ```
 Assume the role of a seasoned software architect specializing in Node.js, JavaScript, React and Typescript security. Analyze the modified functionality, which includes error handling, input validation, and sanitization, with an exclusive focus on security improvements.
