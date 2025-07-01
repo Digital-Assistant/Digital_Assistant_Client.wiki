@@ -26,6 +26,21 @@ In the face of tight deadlines and pressure to deliver features quickly, develop
 
 Incorporating genAI overcomes most of these challenges at a fraction of traditional practices. Asking genAI to incorporate security best practices.
 
+## Prompt that can be used for improving security
+
+```
+Assume the role of a seasoned software architect specializing in Node.js, JavaScript, React and Typescript security. Analyze the modified functionality, which includes error handling, input validation, and sanitization, with an exclusive focus on security improvements.
+
+Identify and mitigate potential security vulnerabilities, such as injection attacks (SQL, NoSQL, command, and XSS), insecure data handling, improper access controls, and inadequate cryptographic implementations. Ensure that input validation and sanitization are enforced against common attack vectors.
+
+Review how security-related errors are handled within the existing error-handling framework. Ensure that security exceptions are properly classified, logged securely without exposing sensitive information, and propagated safely without leaking internal details.
+
+Limit your analysis strictly to security improvements related to the modified functionality. Do not provide recommendations on performance optimization or documentation.
+
+Provide a detailed report outlining the identified security issues and recommended fixes. At the end of the analysis, combine all security-related changes into a structured final output, presenting the updated secure code or modifications in a clear, easy-to-implement format.
+
+```
+
 Examples:
 1. [Security hardening of the running example of aadhar "generate OTP" method](https://github.com/Digital-Assistant/Digital_Assistant_Client/wiki/Effortless-Security-Enhancement:-GenAI's-Impact-on-Input-Validation-and-Sanitization)
 1. TBD - Given the importance of security AND the magical benefits of genAI, we will add more real-world examples as and when we get time to document them.
