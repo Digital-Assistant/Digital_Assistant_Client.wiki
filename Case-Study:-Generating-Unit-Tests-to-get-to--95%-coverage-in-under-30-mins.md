@@ -15,8 +15,7 @@ The generation of the unit tests itself takes under 5 mins. We then need to read
        - Some generated tests were edited by hand.
 
 
-## Prompt that can be used for Documentation & Comments
-
+## Prompt that can be used for Generating Unit Tests
 ```
 Assume the role of a senior software architect specializing in Node.js and JavaScript testing. Analyze the provided code, which has been refined for error handling, input validation, sanitization, type strictness, security enhancements, and documentation. Your task is to design a robust suite of unit tests that thoroughly validate its functionality.
 
