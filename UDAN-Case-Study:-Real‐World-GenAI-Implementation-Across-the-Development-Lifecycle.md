@@ -41,6 +41,7 @@ One of the main objectives in making all this documentation for free is to help 
 1. **Prompting is important:** [Tips on becoming better at prompting](https://github.com/Digital-Assistant/Digital_Assistant_Client/wiki/Some-tips-on-prompting-to-improve-DevSecOps)
 1. **More to come:** [Placeholder for future DevSecOps improvement with LLMs/genAI](https://github.com/Digital-Assistant/Digital_Assistant_Client/wiki/Placeholder-for-list-of-stuff-to-do-with-LLMs)
 1. **Agentic Coding has matured:** [Here are our experiences](https://github.com/Digital-Assistant/Digital_Assistant_Client/wiki/Agentic-coding)
+1. **Legacy Code upgrades:** [Here is some research.](https://www.perplexity.ai/search/i-have-been-using-sourcecode-c-scEHcK5ITgWJNDi.4HCcVw) Now we just need to test this on our Java Code Base.
 
 ## Additional Resources
 
