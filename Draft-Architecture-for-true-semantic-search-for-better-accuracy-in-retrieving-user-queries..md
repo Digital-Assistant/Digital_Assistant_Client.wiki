@@ -118,21 +118,18 @@ sequenceDiagram
 
 ### 5.2 Real-time: Semantic Search (User Query)
 
-This workflow is synchronous and optimized for speed.
+This workflow is synchronous and optimized for speed. It leverages a model deployed directly within Elasticsearch to generate the query embedding on-the-fly, simplifying the application logic.
 
 ```mermaid
 sequenceDiagram
-    title Workflow: Performing a Semantic Search
+    title Workflow: Performing a Semantic Search (with Integrated Embedding)
 
     participant User
     participant Quarkus_API as "Quarkus API Endpoint"
-    participant FastAPI_Service as "Embedding Service"
     participant Elasticsearch
 
     User->>+Quarkus_API: GET /search?q="bill my client"
-    Quarkus_API->>+FastAPI_Service: POST /create-embedding (text="bill my client")
-    FastAPI_Service-->>-Quarkus_API: Returns query vector [0.4, ...]
-    Quarkus_API->>+Elasticsearch: kNN Search (query_vector=[0.4,...], min_score=0.85)
+    Quarkus_API->>+Elasticsearch: kNN Search with query_vector_builder(model_text="bill my client")
     Elasticsearch-->>-Quarkus_API: Returns Top Matching Actions [{id: 1, score: 0.92}, ...]
     Quarkus_API-->>-User: 200 OK (Returns search results)
 ```
