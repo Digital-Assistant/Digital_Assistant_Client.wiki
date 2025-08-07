@@ -134,10 +134,12 @@ sequenceDiagram
     Quarkus_API-->>-User: 200 OK (Returns search results)
 ```
 **Explanation:**
-1.  The Quarkus API receives the search query.
-2.  It calls the Embedding Service to convert the user's query text into a vector.
-3.  It uses this vector in a `knn` query against Elasticsearch, specifying a `min_score` to filter out low-confidence matches.
-4.  Elasticsearch returns the closest matching documents, and the API forwards these to the user.
+Explanation:
+1. The Quarkus API receives the search query from the user.
+1. It constructs a single knn query for Elasticsearch. Instead of providing a pre-computed vector, it uses the query_vector_builder feature, passing the user's raw text directly to Elasticsearch.
+1. Elasticsearch intercepts this, uses its internal deployed model to convert the text to a vector, and then executes the search.
+1. Elasticsearch returns the closest matching documents, and the API forwards these to the user.
+
 
 ### 5.3 Resilience: Fallback Cron Job
 
@@ -206,6 +208,21 @@ PUT /actions-index
 *   **`dense_vector`**: The field type for storing embeddings.
 *   **`dims: 384`**: The dimension of the `all-MiniLM-L6-v2` model. This must match the model output.
 *   **`similarity: "cosine"`**: The metric used to compare vectors.
+
+#### Additional configuration for Elastic
+To enable on-the-fly embedding generation for queries using query_vector_builder, the sentence-transformer model must be deployed directly into the Elasticsearch cluster. This is a one-time setup step for each new model version.
+* Mechanism: The recommended tool for this is Eland, a Python client for bridging the gap between Hugging Face models and Elasticsearch.
+* Action: Run the Eland import script from a machine with Python and access to your Elasticsearch cluster.
+
+``` Bash
+# Install Eland first: pip install eland (Bash script)
+# Then run the import command
+eland_import_hub_model \
+  --url http://your-elasticsearch-host:9200 \
+  --hub-model-id sentence-transformers/all-MiniLM-L6-v2 \
+  --task-type text_embedding \
+  --start
+```
 
 ## 7. Deployment & Operations
 
