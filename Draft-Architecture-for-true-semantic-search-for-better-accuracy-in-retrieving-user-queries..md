@@ -136,9 +136,26 @@ sequenceDiagram
 **Explanation:**
 Explanation:
 1. The Quarkus API receives the search query from the user.
-1. It constructs a single knn query for Elasticsearch. Instead of providing a pre-computed vector, it uses the query_vector_builder feature, passing the user's raw text directly to Elasticsearch.
+1. It constructs a single knn query for Elasticsearch. Instead of providing a pre-computed vector, it uses the query_vector_builder feature, passing the user's raw text directly to Elasticsearch. 
 1. Elasticsearch intercepts this, uses its internal deployed model to convert the text to a vector, and then executes the search.
 1. Elasticsearch returns the closest matching documents, and the API forwards these to the user.
+``` json
+GET /your-b2b-index/_search
+{
+  "knn": {
+    "field": "action_embedding",
+    "k": 5,
+    "num_candidates": 50,
+    "min_score": 0.85,
+    "query_vector_builder": {
+      "text_embedding": {
+        "model_id": "sentence-transformers__all-minilm-l6-v2",
+        "model_text": "Generate an invoice for client X"
+      }
+    }
+  }
+}
+```
 
 
 ### 5.3 Resilience: Fallback Cron Job
