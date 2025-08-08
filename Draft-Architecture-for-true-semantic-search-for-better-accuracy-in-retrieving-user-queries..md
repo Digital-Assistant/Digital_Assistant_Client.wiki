@@ -1,15 +1,14 @@
-
 # Architecture: Semantic Intent Detection Subsystem
 
-*   **Status:** Proposed
-*   **Author:** Gemini
-*   **Last Updated:** August 7, 2025
+*   **Status:** Final
+*   **Author:** KC + Gemini
+*   **Last Updated:** August 8, 2025
 
 ## 1. Overview
 
 This document outlines the architecture for the Semantic Intent Detection subsystem. The primary goal of this system is to allow end-users to interact with the application using natural language. Instead of clicking buttons, a user can type a query (e.g., "I need to bill client X"), and the system will intelligently map this query to the most relevant internal action (e.g., `create_invoice`).
 
-This system is designed to be resilient, scalable, and responsive, ensuring that this powerful feature does not compromise the performance of the main application.
+This system is designed to be resilient, scalable, and responsive, ensuring that this powerful feature does not compromise the performance of the main application. The architecture is based on a **polyglot microservice pattern**, which leverages the best technology for each specific task.
 
 ## 2. Goals and Non-Goals
 
@@ -18,8 +17,7 @@ This system is designed to be resilient, scalable, and responsive, ensuring that
 *   **High Accuracy:** The system must accurately map user queries to the correct internal actions, even when there are no shared keywords.
 *   **Real-time Performance:** User search queries must return results nearly instantly (< 200ms).
 *   **API Responsiveness:** The process of creating embeddings for new labels must not block the main API thread or slow down user-facing operations.
-*   **Resilience:** The system must be able to handle temporary failures (e.g., the embedding service is down) and recover gracefully.
-*   **Scalability:** The architecture should be able to scale to handle a large number of actions and a high volume of user queries.
+*   **Resilience & Decoupling:** The system must be able to handle temporary failures (e.g., the embedding service is down) and recover gracefully. Core components should be independently scalable and deployable.
 *   **Technology Agnostic Queue:** The queuing system should be usable by other current and future microservices, regardless of programming language.
 
 ### Non-Goals
@@ -30,7 +28,7 @@ This system is designed to be resilient, scalable, and responsive, ensuring that
 
 ## 3. High-Level Architecture
 
-The system is designed using a polyglot microservice architecture. This allows us to use the best technology for each job: Java/Quarkus for robust enterprise logic and Python for its mature Machine Learning ecosystem. A message queue decouples the components for resilience and responsiveness.
+The system uses a dedicated Python microservice for ML inference, a Java/Quarkus backend for core logic, and a message queue to decouple the components for resilience and responsiveness.
 
 ```mermaid
 C4Context
@@ -57,9 +55,9 @@ C4Context
 
 ### Component Responsibilities
 
-*   **Quarkus Backend:** The main application. It handles all user API requests, business logic, and database persistence. It acts as both a **Producer** and **Consumer** for the job queue.
-*   **Embedding Service:** A small Python/FastAPI microservice. Its sole responsibility is to generate vector embeddings from text using a sentence-transformer model.
-*   **RabbitMQ:** A message broker that manages the queue for background jobs (embedding creation). It decouples the main API from the time-consuming embedding process.
+*   **Quarkus Backend:** The main application. It handles all user API requests, business logic, and database persistence. It acts as both a **Producer** and **Consumer** for the job queue and orchestrates calls to other services.
+*   **Embedding Service:** A small, specialized Python/FastAPI microservice. Its sole responsibility is to generate vector embeddings from text. It is a stateless service.
+*   **RabbitMQ:** A message broker that manages the queue for asynchronous background jobs (embedding creation). It decouples the main API from time-consuming tasks.
 *   **Elasticsearch:** The search engine. It stores the action labels and their corresponding vector embeddings and performs the high-speed k-Nearest Neighbor (kNN) semantic search.
 *   **MariaDB:** The primary "source of truth" database. It stores all application data, including a backup of the generated embeddings.
 
@@ -110,53 +108,27 @@ sequenceDiagram
     Elasticsearch-->>-Quarkus_Consumer: OK
     Quarkus_Consumer->>-RabbitMQ: Acknowledge Job (ack)
 ```
-**Explanation:**
-1.  The Quarkus API receives the request, saves the label text to MariaDB, and immediately publishes a job to RabbitMQ.
-2.  It instantly returns a `201 Created` response to the user.
-3.  A separate background worker (`Quarkus_Consumer`) picks up the job, calls the Python service to get the embedding, updates MariaDB, and indexes the document in Elasticsearch.
-4.  Once complete, the job is acknowledged and removed from the queue.
 
 ### 5.2 Real-time: Semantic Search (User Query)
 
-This workflow is synchronous and optimized for speed. It leverages a model deployed directly within Elasticsearch to generate the query embedding on-the-fly, simplifying the application logic.
+This workflow is synchronous and optimized for speed. It involves two distinct network calls orchestrated by the Quarkus backend.
 
 ```mermaid
 sequenceDiagram
-    title Workflow: Performing a Semantic Search (with Integrated Embedding)
+    title Workflow: Performing a Semantic Search
 
     participant User
     participant Quarkus_API as "Quarkus API Endpoint"
+    participant FastAPI_Service as "Embedding Service"
     participant Elasticsearch
 
     User->>+Quarkus_API: GET /search?q="bill my client"
-    Quarkus_API->>+Elasticsearch: kNN Search with query_vector_builder(model_text="bill my client")
+    Quarkus_API->>+FastAPI_Service: POST /create-embedding (text="bill my client")
+    FastAPI_Service-->>-Quarkus_API: Returns query vector [0.4, ...]
+    Quarkus_API->>+Elasticsearch: kNN Search (query_vector=[0.4,...], min_score=0.85)
     Elasticsearch-->>-Quarkus_API: Returns Top Matching Actions [{id: 1, score: 0.92}, ...]
     Quarkus_API-->>-User: 200 OK (Returns search results)
 ```
-**Explanation:**
-Explanation:
-1. The Quarkus API receives the search query from the user.
-1. It constructs a single knn query for Elasticsearch. Instead of providing a pre-computed vector, it uses the query_vector_builder feature, passing the user's raw text directly to Elasticsearch. 
-1. Elasticsearch intercepts this, uses its internal deployed model to convert the text to a vector, and then executes the search.
-1. Elasticsearch returns the closest matching documents, and the API forwards these to the user.
-``` json
-GET /your-b2b-index/_search
-{
-  "knn": {
-    "field": "action_embedding",
-    "k": 5,
-    "num_candidates": 50,
-    "min_score": 0.85,
-    "query_vector_builder": {
-      "text_embedding": {
-        "model_id": "sentence-transformers__all-minilm-l6-v2",
-        "model_text": "Generate an invoice for client X"
-      }
-    }
-  }
-}
-```
-
 
 ### 5.3 Resilience: Fallback Cron Job
 
@@ -182,10 +154,40 @@ sequenceDiagram
         RabbitMQ-->>-Quarkus_Scheduler: Acknowledge Publish
     end
 ```
-**Explanation:**
-The cron job queries the database for actions that are missing an embedding. For any it finds, it re-publishes the job to RabbitMQ, giving it another chance to be processed by the background worker.
 
-## 6. Data Schema and Storage
+## 6. Component Design: Embedding Service
+
+The Embedding Service is a critical but simple component. It is a stateless REST API with a single, primary endpoint.
+
+```mermaid
+graph TD
+    subgraph "Embedding Service (Python/FastAPI)"
+        direction LR
+        
+        A["POST /create-embedding"] --> B{"Request Body Validation"}
+        B -->|Valid| C{"Load SentenceTransformer Model"}
+        C --> D["Encode Text to Vector"]
+        D --> E["Return JSON Response (200 OK)"]
+        B -->|Invalid| F["Return Error (422)"]
+
+        subgraph " "
+           NoteForC["Note:<br/>The model is loaded once<br/>on startup to ensure<br/>low latency for all requests."]
+        end
+    end
+
+    C -.-> NoteForC
+
+    style C fill:#f9f,stroke:#333,stroke-width:2px
+    style NoteForC stroke:#999,stroke-width:1px,stroke-dasharray:3 3,fill:#fff
+```
+
+*   **Endpoint:** `/create-embedding`
+*   **Method:** `POST`
+*   **Request Body:** `{"text": "string to embed"}`
+*   **Success Response (200 OK):** `{"embedding": [0.1, 0.2, ...]}`
+*   **Failure Response (422):** Unprocessable Entity (if `text` field is missing or invalid).
+
+## 7. Data Schema and Storage
 
 ### MariaDB
 
@@ -226,27 +228,12 @@ PUT /actions-index
 *   **`dims: 384`**: The dimension of the `all-MiniLM-L6-v2` model. This must match the model output.
 *   **`similarity: "cosine"`**: The metric used to compare vectors.
 
-#### Additional configuration for Elastic
-To enable on-the-fly embedding generation for queries using query_vector_builder, the sentence-transformer model must be deployed directly into the Elasticsearch cluster. This is a one-time setup step for each new model version.
-* Mechanism: The recommended tool for this is Eland, a Python client for bridging the gap between Hugging Face models and Elasticsearch.
-* Action: Run the Eland import script from a machine with Python and access to your Elasticsearch cluster.
-
-``` Bash
-# Install Eland first: pip install eland (Bash script)
-# Then run the import command
-eland_import_hub_model \
-  --url http://your-elasticsearch-host:9200 \
-  --hub-model-id sentence-transformers/all-MiniLM-L6-v2 \
-  --task-type text_embedding \
-  --start
-```
-
-## 7. Deployment & Operations
+## 8. Deployment & Operations
 
 *   **Containerization:** All components (Quarkus App, FastAPI Service, Elasticsearch, RabbitMQ, MariaDB) should be containerized using Docker for consistent deployments.
 *   **Configuration:** All external endpoints (RabbitMQ host, Python service URL, Elasticsearch host) will be managed via Quarkus's `application.properties` and environment variables.
 *   **Monitoring:** Key metrics to monitor include:
     *   RabbitMQ queue depth (a consistently growing queue indicates a problem with the consumer).
-    *   Latency of the Embedding Service.
+    *   Latency and error rate of the Embedding Service.
     *   Latency of Elasticsearch `knn` queries.
     *   Error rates in the Quarkus Consumer.
