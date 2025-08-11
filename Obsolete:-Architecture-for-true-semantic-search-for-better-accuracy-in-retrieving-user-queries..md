@@ -1,3 +1,9 @@
+
+
+# Important !!! - This document is obsolete. The new architecture is here: [Simplified Architecture](https://github.com/Digital-Assistant/Digital-Assistant-Server/wiki/Architecture:-Semantic-Intent-Detection-Subsystem)
+
+
+
 # Architecture: Semantic Intent Detection Subsystem
 
 *   **Status:** Final
