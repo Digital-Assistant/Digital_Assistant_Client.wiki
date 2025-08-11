@@ -281,6 +281,13 @@ You can check the installable folder and add the change to installable itself
 <summary>Click to expand</summary>
 
 ```
+Context: 
+We have built a browser plugin based on Manifest V3. 
+The main functionality of this application is to record user clicks and then replay them on demand. 
+While we initially built this as a Manifest v3 plugin, we re-engineered this so that developers can integrate this directly in their application can be seen in this <file name>
+We want to make sure that this can be integrated into any js framework - React/Angular/Vue etc. 
+We noticed that each customer is looking to change the UI quite a bit. We decided to separate out the UI from the core functionality so that integrators/customers can build their own complete custom UI and just include our SDK for the functionality.
+
 Objective
 Refactor the provided React TypeScript code to separate core functionality from the UI layer. The core functionality should be published as a reusable npm package, encompassing business logic, state management (Redux), and authentication (Keycloak). The UI layer will utilize this package to implement various layouts and presentations.
 Architecture Goals
