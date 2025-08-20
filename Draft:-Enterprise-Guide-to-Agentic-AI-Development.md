@@ -29,15 +29,15 @@ Below is the outline based on our work so far. We will be detailing this out ove
     *   1.1.4 **Principle IV: Verifiability is Trust.** The role of automated testing and CI in validating agent-generated work.
 
 *   **1.2 The Foundational Artifacts**
-    *   1.2.1 The **`AGENTS.md`** File: The Agent's Operating Manual
-    *   1.2.2 The **`CONVENTIONS.md`** File: The Project's Rulebook
+    *   1.2.1 The **[`AGENTS.md`](https://github.com/Digital-Assistant/Digital-Assistant-Server/blob/master/AGENTS.md)** File: The Agent's Operating Manual
+    *   1.2.2 The **[`CONVENTIONS.md`](https://github.com/Digital-Assistant/Digital-Assistant-Server/blob/master/CONVENTIONS.md)** File: The Project's Rulebook
     *   1.2.3 **Issue Templates:** Structuring Work for Machines
     *   1.2.4 **Architecture Decision Records (ADRs):** Providing Context and Constraints
 
 ### **Part 2: The Agent's Workshop: Environment & Tooling**
 
 *   **2.0 The Monorepo Strategy**
-    *   2.0.1 Why a Monorepo is Essential for Agentic Workflows
+    *   2.0.1 Why a Monorepo is useful for Agentic Workflows
     *   2.0.2 Achieving Atomic Commits and Unified Project Management
 
 *   **2.1 The Reproducible Environment: Docker & `docker-compose`**
@@ -52,7 +52,7 @@ Below is the outline based on our work so far. We will be detailing this out ove
     *   2.2.5 Securely Providing Credentials with `gemini secret` and PATs
 
 *   **2.3 The Agent's Hands: Building Custom Tools**
-    *   2.3.1 The `axtools` Framework: How the Sandbox Loads Tools
+    *   2.3.1 ~The `axtools` Framework: How the Sandbox Loads Tools~
     *   2.3.2 Designing a Tool: The `gh` CLI Wrapper Pattern
     *   2.3.3 A Curated Toolbox: Essential Tools for a Development Agent (File I/O, Git, `gh`, Shell Execution)
     *   2.3.4 How to Add and Test New Tools
