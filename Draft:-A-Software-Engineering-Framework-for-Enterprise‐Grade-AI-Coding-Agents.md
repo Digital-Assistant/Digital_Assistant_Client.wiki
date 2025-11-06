@@ -47,7 +47,7 @@ In mid-2025, we re-evaluated the landscape and found that **"Coding Agents"** li
 
 Trying to build production systems with this method is a recipe for developer burnout and project failure.
 
-![guaton-computadora](https://github.com/user-attachments/assets/7dfcbd86-1493-4fc1-b205-e8821fdb5e0a)
+![ik5JKk](https://github.com/user-attachments/assets/e8e3f8b5-1aae-446a-ac00-aa8de00456c1)
 
 ---
 
@@ -66,7 +66,7 @@ Before writing a single line of code, we use LLMs as expert partners in product 
 
 *   **TBD: Need Diagram here: Process:** Feature Overview -> GenAI-aided Research -> Conceptual Architecture -> Technical Architecture -> Epics -> User Stories -> Tasks.
 *   **Output:** We generate highly detailed specifications, supplemented with precise diagrams (which LLMs like Mermaid excel at):
-    *   Architecture Diagrams - 
+    *   Requirements and Architecture Diagrams - [Semantic Search with various illustrative diagrams - The Epics are linked at the bottom.](https://github.com/Digital-Assistant/Digital-Assistant-Server/wiki/Architecture:-Semantic-Intent-Detection-Subsystem), [Refactoring to create SDK](https://github.com/Digital-Assistant/Digital-Assistant-SDK/wiki/Digital-Assistant-%E2%80%90-Decoupled-SDK-Architecture), [Better JS compatibility](https://github.com/Digital-Assistant/Digital-Assistant-SDK/wiki/Enhanced-Recording-and-Playback-Architecture-for-Universal-Element-Handling)
     *   Sequence Diagrams
     *   State Diagrams and Flow Charts
 *   **Benefit:** This creates an unambiguous "source of truth" for both human developers and the AI Coding Agent.
