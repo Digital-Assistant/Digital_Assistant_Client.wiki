@@ -1,4 +1,4 @@
-*Achieving a 4x-5x Demonstrable ROI by Moving Beyond "Vibe Coding"*
+*Achieving a 4x-5x Demonstrable ROI by "*ANTI* - Vibe Coding"*
 
 ### Executive Summary
 
