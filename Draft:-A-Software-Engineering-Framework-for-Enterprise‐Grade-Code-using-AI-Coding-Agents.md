@@ -19,11 +19,16 @@ Our journey with AI in development began with the **"Coding Assistant"** paradig
 *   **Context Source:** The primary context is the existing codebase, indexed by the assistant.
 
 ***Diagram 1: The Traditional Coding Assistant Workflow***
+```mermaid
+graph LR
+    User_Prompt[User Prompt] <--> Coding_Assistant
+    Coding_Assistant <--> genAI[genAI]
 
+    subgraph Coding_Assistant [Coding Assistant]
+        System_Prompt[System Prompt]
+        Indexed_Code[Selection from indexed code]
+    end
 ```
-TBD - Need to create this diagram. [User Prompt + Referenced Code Files] -> [Coding Assistant (Internal Prompt + Indexed Code)] -> [LLM] -> [Code Suggestion]
-```
-
 **Observation:** While useful, this approach yielded incremental gains. The quality was highly dependent on the tool's code-indexing capability, with tools like SourceGraph Cody showing superior performance due to their expertise in this area.
 
 **The Shift to Agentic Coding:**
@@ -81,8 +86,25 @@ The detailed tasks generated in Step 1 become the primary input for the Coding A
 With this rich context, the Coding Agent is no longer "vibing." It is executing a well-defined engineering plan.
 
 ***Diagram 2: The Engineered Agentic Workflow***
-```
-TBD: This diagram needs to be made. [GitHub Task (w/ Acceptance Criteria)] + [Application Context (Diagrams, Specs)] + [Agents.md instructions] -> [Coding Agent (Advanced Planning & Contextualization)] -> [LLM] -> [Multi-Step Execution Plan & Code Output]
+```mermaid
+graph LR
+    subgraph Inputs
+        direction TB
+        Specs["Specs, Diagrams,<br/>Acceptance Criteria"]
+        User_Prompt[User Prompt aka github task]
+        AgentsMD[AGENTS.md]
+    end
+
+    subgraph Coding_Agent [Coding Agent]
+        System_Prompt[System Prompt]
+        Indexed_Code[Selection from indexed code]
+        Agentic_workflow[Agentic Workflow] 
+    end
+
+    Specs --> Coding_Agent
+    User_Prompt <--> Coding_Agent
+    AgentsMD --> Coding_Agent
+    Coding_Agent <--> genAI[genAI]
 ```
 
 **Step 4: Implement Rigorous Human-in-the-Loop Governance**
