@@ -68,8 +68,37 @@ To overcome these limitations, we developed a framework centered on a crucial, o
 
 **Step 1: Use GenAI for Pre-Coding Requirement & Specification Generation**
 Before writing a single line of code, we use LLMs as expert partners in product management and architecture. This compresses weeks of manual work into days.
+To eliminate ambiguity and create specifications that are both human-readable and machine-executable, we integrate Behavior-Driven Development (BDD). After a User Story is defined, we use BDD's Gherkin syntax (Given, When, Then) to write concrete scenarios that describe the system's behavior.
+These scenarios, saved in .feature files, become our living documentation and our formal acceptance criteria.
 
-*   **TBD: Need Diagram here: Process:** Feature Overview -> GenAI-aided Research -> Conceptual Architecture -> Technical Architecture -> Epics -> User Stories -> Tasks.
+```mermaid
+graph TD
+    subgraph Context_Engineering [Context Engineering / Pre-Coding Phase]
+        direction TB
+        
+        Step1[Feature Overview]
+        Step2[GenAI-aided Research]
+        Step3[Conceptual Architecture]
+        Step4[Technical Architecture]
+        Step5[Epics]
+        Step6[User Stories]
+        Step7[BDD Scenarios - dot-feature files]
+        Step8[Tasks]
+
+        Step1 --> Step2
+        Step2 --> Step3
+        Step3 --> Step4
+        Step4 --> Step5
+        Step5 --> Step6
+        Step6 --> Step7
+        Step7 --> Step8
+    end
+
+    %% Styling to highlight the flow
+    style Step1 fill:#f9f9f9,stroke:#333,stroke-width:1px
+    style Step2 fill:#e1f5fe,stroke:#0277bd,stroke-width:2px
+    style Step7 fill:#e8f5e9,stroke:#2e7d32,stroke-width:2px
+```
 *   **Output:** We generate highly detailed specifications, supplemented with precise diagrams (which LLMs like Mermaid excel at):
     *   Requirements and Architecture Diagrams - [Semantic Search with various illustrative diagrams - The Epics are linked at the bottom.](https://github.com/Digital-Assistant/Digital-Assistant-Server/wiki/Architecture:-Semantic-Intent-Detection-Subsystem), [Refactoring to create SDK](https://github.com/Digital-Assistant/Digital-Assistant-SDK/wiki/Digital-Assistant-%E2%80%90-Decoupled-SDK-Architecture), [Better JS compatibility](https://github.com/Digital-Assistant/Digital-Assistant-SDK/wiki/Enhanced-Recording-and-Playback-Architecture-for-Universal-Element-Handling)
     *   Sequence Diagrams
@@ -81,6 +110,7 @@ The detailed tasks generated in Step 1 become the primary input for the Coding A
 *   A clear description of the goal.
 *   Relevant architectural context and diagrams.
 *   Precise, GenAI-generated "Acceptance Criteria."
+*   We found one [redditor](https://www.reddit.com/r/ChatGPTCoding/s/AtE9MFTwoi) suggesting BDD/Gherkin files and decided to include this into our flow. (TBD: Need to adopt and link some of our gherkin files.)
 
 **Step 3: Execute with an Agentic Workflow**
 With this rich context, the Coding Agent is no longer "vibing." It is executing a well-defined engineering plan.
