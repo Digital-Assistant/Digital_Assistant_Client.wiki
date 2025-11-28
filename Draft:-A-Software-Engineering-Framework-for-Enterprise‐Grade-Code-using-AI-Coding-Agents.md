@@ -120,9 +120,10 @@ With this rich context, the Coding Agent is no longer "vibing." It is executing 
 graph LR
     subgraph Inputs
         direction TB
-        Specs["Specs, Diagrams,<br/>Acceptance Criteria"]
+        Specs["Specs, Diagrams, BDD,<br/>Acceptance Criteria"]
         User_Prompt[User Prompt aka github task]
         AgentsMD[AGENTS.md]
+        ConventionsMD[Conventions.md]
     end
 
     subgraph Coding_Agent [Coding Agent]
