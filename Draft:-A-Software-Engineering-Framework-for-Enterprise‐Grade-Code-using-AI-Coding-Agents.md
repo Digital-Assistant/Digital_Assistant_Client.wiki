@@ -196,3 +196,10 @@ This approach is powerful but requires discipline. "Garbage In, Garbage Out" (GI
 ### Appendix
 
 [A reddit convo](https://www.reddit.com/r/ChatGPTCoding/s/AtE9MFTwoi)
+
+###Some links for research
+https://zed.dev/
+https://github.com/gemini-cli-extensions/conductor
+https://geminicli.com/extensions/?name=gemini-cli-extensionsconductor
+https://github.com/browser-use/browser-use
+https://www.warp.dev/
