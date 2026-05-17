@@ -23,6 +23,10 @@ This document outlines the architectural blueprint for scaling AI coding agents 
 By enforcing strict pipelines, localized context retrieval, and artifact-driven development, this framework eliminates context window bloat, prevents specification drift, and reduces LLM API costs significantly (needs further benchmarking) compared to ad-hoc agentic workflows.
 
 ---
+
+_**Note: opencode can be integrated into VSCode for a richer visual experience**_
+
+---
 High-Level System Context Diagram
 ---
 ```mermaid
