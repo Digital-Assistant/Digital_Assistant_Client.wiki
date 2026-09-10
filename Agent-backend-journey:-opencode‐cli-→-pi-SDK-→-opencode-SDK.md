@@ -72,5 +72,5 @@ That assumption is why the indexer gate has been made mandatory: it verifies the
 ## What this journey taught us
 
 1. **In-process was the right instinct, but not sufficient.** Startup economics pointed at pi; the tool ecosystem pointed at opencode. Both were real constraints.
-2. **Don't skimp on the research.** Double check your assumptions as genAI will not do this for you. While we know this as a general principle, wasting a couple of days and a few million tokens was a suitable price for negligence.
+2. **Don't skimp on the research.** Double check your assumptions as genAI will not do this for you. While we know this as a general principle, wasting a couple of days and a few million tokens was a suitable price for negligence. We thank our lucky stars that we researched goose-sdk enough to realise that it was not at all a good fit for our harness. 
 3. **Keep backends behind a factory.** Our insistence on good architecture principles ensured that we could swap the default three times without touching the core engine, the pass definitions, or the pipeline state machine. 
